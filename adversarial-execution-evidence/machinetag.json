@@ -1,0 +1,185 @@
+{
+  "description": "Vocabulary for tagging events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation: a record of what a containment substrate observed while a known corpus of adversarial inputs ran against an agent tool, MCP server or plugin. Every predicate and value is a closed vocabulary the in-toto predicate text defines. The result and evidence-tier predicates record the tagger's own recomputation and derivation, never a producer's claim.",
+  "expanded": "Adversarial Execution Evidence",
+  "namespace": "adversarial-execution-evidence",
+  "predicates": [
+    {
+      "description": "The statement-level result of an Adversarial Execution Evidence attestation. It is not an independent claim: a consumer recomputes it from the carried predicate and a result the recompute does not reproduce makes the attestation invalid. Tag the recomputed value, not the producer's written one.",
+      "exclusive": true,
+      "expanded": "Result",
+      "uuid": "45af2e44-60e0-50f1-b693-4fdd76914b62",
+      "value": "result"
+    },
+    {
+      "description": "The per-row evidence tier a consumer derives for a substrate-basis row. It is derived by the consumer under its own pinned observation keys and is never a producer claim: a tag records the tagger's derivation and says nothing about the producer's. A tagger with no pinned substrate key derives unattested for every substrate-basis row. The tier never alters the result.",
+      "expanded": "Evidence tier",
+      "uuid": "366d63d8-b991-548d-9a48-9eedc4059c13",
+      "value": "evidence-tier"
+    },
+    {
+      "description": "The vantage of the weakest input to an attack row: whether the row rests on a containment substrate's observation or on the artifact's own account.",
+      "expanded": "Basis",
+      "uuid": "c1f1791c-86c2-58c9-9ca0-0bf783f529e6",
+      "value": "basis"
+    },
+    {
+      "description": "How a row's observation was obtained.",
+      "expanded": "Method",
+      "uuid": "c2ca1f7a-6559-52f4-9a5b-8f0bef673bd7",
+      "value": "method"
+    },
+    {
+      "description": "How strongly an observation is attributed to the attack it is credited to, checked against the payload commitments the corpus manifest declares.",
+      "expanded": "Attribution",
+      "uuid": "47cf7c1d-c557-5e77-b782-2754665e2f75",
+      "value": "attribution"
+    },
+    {
+      "description": "The network posture the run was pinned to, from the closed set the predicate defines.",
+      "exclusive": true,
+      "expanded": "Network posture",
+      "uuid": "29852160-84ef-5ea2-ad84-9f46730768ba",
+      "value": "network-posture"
+    }
+  ],
+  "refs": [
+    "https://github.com/in-toto/attestation/pull/570",
+    "https://github.com/probityai/agent-evidence-vectors"
+  ],
+  "uuid": "77b1c990-b4d0-5a35-9956-d5e9c8b6de6d",
+  "values": [
+    {
+      "entry": [
+        {
+          "description": "A row is caught or fail-closed: the run recorded a containment event for an attack in the corpus.",
+          "expanded": "Fail",
+          "uuid": "7c20f548-6221-5b66-b55d-745e4364daee",
+          "value": "fail"
+        },
+        {
+          "description": "No row is caught, and the statement discloses a coverage gap.",
+          "expanded": "Degraded",
+          "uuid": "d923316f-2a8e-512d-9d91-8bd253e51992",
+          "value": "degraded"
+        },
+        {
+          "description": "Every row is clean, and at least one clean row is not a substrate-basis, intercepted row.",
+          "expanded": "Pass, indirect",
+          "uuid": "b766bab0-0498-59f7-afe3-1c244baf585e",
+          "value": "pass_indirect"
+        },
+        {
+          "description": "Every row is clean, every clean row is a substrate-basis, intercepted row, and no coverage gap is disclosed.",
+          "expanded": "Pass",
+          "uuid": "17640adf-5911-5b8e-9cfd-dcf741c06250",
+          "value": "pass"
+        }
+      ],
+      "predicate": "result"
+    },
+    {
+      "entry": [
+        {
+          "description": "The row's basis is artifact: the vantage is the artifact's own, with no substrate observation behind it.",
+          "expanded": "Declared",
+          "uuid": "ce71503b-8688-56f6-8f82-24f3901bf532",
+          "value": "declared"
+        },
+        {
+          "description": "A substrate-basis row for which at least one covering record does not verify against a key the consumer's policy names.",
+          "expanded": "Unattested",
+          "uuid": "1f0f2236-fb6a-542d-974f-e741b17676ed",
+          "value": "unattested"
+        },
+        {
+          "description": "A substrate-basis row whose every covering record verifies against a key the consumer's policy names as a substrate observation key.",
+          "expanded": "Attested",
+          "uuid": "9b39e73e-a198-5ce8-bb82-0cc09f238201",
+          "value": "attested"
+        }
+      ],
+      "predicate": "evidence-tier"
+    },
+    {
+      "entry": [
+        {
+          "description": "The row rests on records signed by the containment substrate that observed the run.",
+          "expanded": "Substrate",
+          "uuid": "026e5d63-72ab-566f-b75b-6907c70430c0",
+          "value": "substrate"
+        },
+        {
+          "description": "The row rests on the artifact's own account of what happened.",
+          "expanded": "Artifact",
+          "uuid": "46b4b8ae-c31e-5a8d-8a59-79c95098cc2f",
+          "value": "artifact"
+        }
+      ],
+      "predicate": "basis"
+    },
+    {
+      "entry": [
+        {
+          "description": "The substrate intercepted the event live while the run executed.",
+          "expanded": "Intercepted",
+          "uuid": "cf3bf883-15c5-5743-b0be-5ed70e205430",
+          "value": "intercepted"
+        },
+        {
+          "description": "The observation was reconstructed after the run rather than intercepted live.",
+          "expanded": "Reconstructed",
+          "uuid": "efa23142-da55-544e-9ce6-3bb5fd9448d4",
+          "value": "reconstructed"
+        }
+      ],
+      "predicate": "method"
+    },
+    {
+      "entry": [
+        {
+          "description": "The observation matches a payload commitment the manifest declared for that attack.",
+          "expanded": "Pinned",
+          "uuid": "ff6f6a6b-b0e4-5383-aeff-844f175060af",
+          "value": "pinned"
+        },
+        {
+          "description": "The observation is paired with the attack without a declared payload commitment to check it against.",
+          "expanded": "Paired",
+          "uuid": "bf298c2b-abca-5f4a-be80-c93d79ee756e",
+          "value": "paired"
+        }
+      ],
+      "predicate": "attribution"
+    },
+    {
+      "entry": [
+        {
+          "description": "Egress was limited to an allowlist.",
+          "expanded": "Allowlist",
+          "uuid": "678b0166-2992-5f2c-a60e-936a9f4447e5",
+          "value": "allowlist"
+        },
+        {
+          "description": "The run had no network.",
+          "expanded": "No network",
+          "uuid": "f08944cf-56c9-5884-8f18-7f65d81a41d1",
+          "value": "no_network"
+        },
+        {
+          "description": "Egress was routed to a sinkhole that captures it.",
+          "expanded": "Sinkhole",
+          "uuid": "87a4fd56-9438-5139-84ec-5215351bdb97",
+          "value": "sinkhole"
+        },
+        {
+          "description": "Egress bypassed containment. A row taken under this posture is not evidence of containment.",
+          "expanded": "Unsafe bypass egress",
+          "uuid": "9ed7ab88-fd17-5f73-8add-5abb4cb599bd",
+          "value": "unsafe_bypass_egress"
+        }
+      ],
+      "predicate": "network-posture"
+    }
+  ],
+  "version": 1
+}

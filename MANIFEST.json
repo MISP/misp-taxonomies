@@ -64,6 +64,11 @@
       "version": 5
     },
     {
+      "description": "Vocabulary for tagging events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation: a record of what a containment substrate observed while a known corpus of adversarial inputs ran against an agent tool, MCP server or plugin. Every predicate and value is a closed vocabulary the in-toto predicate text defines. The result and evidence-tier predicates record the tagger's own recomputation and derivation, never a producer's claim.",
+      "name": "adversarial-execution-evidence",
+      "version": 1
+    },
+    {
       "description": "An overview and description of the adversary infrastructure",
       "name": "adversary",
       "version": 6
@@ -935,5 +940,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261129"
+  "version": "20261201"
 }
