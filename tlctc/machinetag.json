@@ -1,8 +1,8 @@
 {
   "namespace": "tlctc",
   "expanded": "TLCTC - Top Level Cyber Threat Clusters",
-  "description": "TLCTC (Top Level Cyber Threat Clusters) is a cause-oriented cyber threat taxonomy: exactly ten non-overlapping clusters, each defined by the generic vulnerability an attacker exploits rather than by the outcome of the attack. Tags follow TLCTC v2.7. Use cluster= for every cluster whose generic vulnerability was exploited at some step of the attack path (one tag per distinct cluster observed) and entry-cluster= for the cluster of the first step.",
-  "version": 3,
+  "description": "TLCTC (Top Level Cyber Threat Clusters) is a cause-oriented cyber threat taxonomy: exactly ten non-overlapping clusters, each defined by the generic vulnerability an attacker exploits rather than by the outcome of the attack. Tags follow TLCTC v2.8. Use cluster= for every cluster whose generic vulnerability was exploited at some step of the attack path (one tag per distinct cluster observed) and entry-cluster= for the cluster of the first step.",
+  "version": 4,
   "refs": [
     "https://www.tlctc.net",
     "https://github.com/Barnes70/TLCTC",
