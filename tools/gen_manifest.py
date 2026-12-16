@@ -37,6 +37,19 @@ def generateManifest(taxonomies):
         manifest['taxonomies'].append(taxObj)
     return manifest
 
+def keepVersionIfUnchanged(manifest):
+    # The version is the date the manifest last changed. Keep it when nothing
+    # else changed, so regenerating on a later day leaves the file as it is.
+    try:
+        with open(TAXONOMY_ROOT_PATH / 'MANIFEST.json', 'rb') as f:
+            previous = json.load(f)
+    except (OSError, ValueError):
+        return
+    if not isinstance(previous, dict) or not previous.get('version'):
+        return
+    if dict(manifest, version=previous['version']) == previous:
+        manifest['version'] = previous['version']
+
 def saveManifest(manifest):
     with open(TAXONOMY_ROOT_PATH / 'MANIFEST.json', 'w') as f:
         json.dump(manifest, f, indent=2, sort_keys=True, ensure_ascii=False)
@@ -48,5 +61,6 @@ def awesomePrint(text):
 if __name__ == "__main__":
     taxonomies = fetchTaxonomies()
     manifest = generateManifest(taxonomies)
+    keepVersionIfUnchanged(manifest)
     saveManifest(manifest)
     awesomePrint('> Manifest saved!')
