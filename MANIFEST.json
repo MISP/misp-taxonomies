@@ -774,6 +774,11 @@
       "version": 4
     },
     {
+      "description": "Origin and collection status of RIPE Atlas measurements created or imported from MISP.",
+      "name": "ripe-atlas",
+      "version": 2
+    },
+    {
       "description": "Reference Security Incident Classification Taxonomy",
       "name": "rsit",
       "version": 1003
