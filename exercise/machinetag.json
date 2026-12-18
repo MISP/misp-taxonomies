@@ -47,6 +47,12 @@
       "expanded": "Generic",
       "description": "Generic exercise which are not named.",
       "uuid": "8e9920d1-ddbf-534f-b4b8-d3df14d9cdfa"
+    },
+    {
+      "value": "synthetic-model",
+      "expanded": "Synthetic model",
+      "description": "Identifies the synthetic model used to represent the setting, entities and relationships of an exercise.",
+      "uuid": "6a35466a-1592-5ccb-b83a-00771a1b4205"
     }
   ],
   "values": [
@@ -269,9 +275,20 @@
           "uuid": "de4a35f2-b34c-4a10-aff7-485cfc8dde3d"
         }
       ]
+    },
+    {
+      "predicate": "synthetic-model",
+      "entry": [
+        {
+          "value": "nacre",
+          "expanded": "Synthetic Exercise World (Nacre)",
+          "description": "The Synthetic Exercise World Format models the fictional planet Nacre, its countries, organisations, infrastructure and threat actors.",
+          "uuid": "545d48e0-116c-5f8b-9fe3-15cdc26d603a"
+        }
+      ]
     }
   ],
-  "version": 16,
+  "version": 17,
   "description": "Exercise is a taxonomy to describe if the information is part of one or more cyber or crisis exercise.",
   "expanded": "Exercise",
   "namespace": "exercise",
