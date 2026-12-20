@@ -1,0 +1,53 @@
+{
+  "namespace": "fimi-exposure",
+  "expanded": "FIMI Exposure Matrix",
+  "description": "Optional EEAS Exposure Matrix assessment of one channel during a documented period. Record the state, basis, date and limitations in an Analyst Note. Leave unresolved channels untagged.",
+  "version": 1,
+  "type": [
+    "attribute"
+  ],
+  "refs": [
+    "https://euvsdisinfo.eu/uploads/2026/01/EEAS-3rd-ThreatReport-March-2025-05-Digital-HD.pdf#page=15"
+  ],
+  "predicates": [
+    {
+      "value": "channel",
+      "expanded": "Channel assessment",
+      "description": "Select one supported category for the channel attribute. Reassess when the evidence changes.",
+      "exclusive": true,
+      "uuid": "1c092b3a-0a9a-4ced-9aee-227e7fb79abc"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "channel",
+      "entry": [
+        {
+          "value": "official-state-channel",
+          "expanded": "Official state channel",
+          "description": "Overt, attributed. The state institution or representative communicates through a verified official channel.",
+          "uuid": "d327d461-60e4-4912-92eb-30e8db09e5ae"
+        },
+        {
+          "value": "state-controlled-outlet",
+          "expanded": "State-controlled outlet",
+          "description": "Overt, attributed. Evidence establishes state control over the outlet, including editorial direction. Funding alone is insufficient.",
+          "uuid": "f3c9097d-eb45-4b31-a7c9-d6b74c41b296"
+        },
+        {
+          "value": "state-linked-channel",
+          "expanded": "State-linked channel",
+          "description": "Covert, attributed. Strong corroborated evidence connects the channel to a state despite concealment of that relationship.",
+          "uuid": "59bcf8ca-b0d2-4af5-837e-8095534bb07c"
+        },
+        {
+          "value": "state-aligned-channel",
+          "expanded": "State-aligned channel",
+          "description": "Unattributed. Require technical and behavioural indicators that together show a strong, repeated pattern of interaction or alignment with FIMI-attributed infrastructure. Narrative alignment alone is insufficient. State control remains unproven.",
+          "uuid": "18782da7-6423-48b9-a5d1-64e4c6cafe3a"
+        }
+      ]
+    }
+  ],
+  "uuid": "c2311fd5-665f-4061-bab1-c10204fcdac2"
+}

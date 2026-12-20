@@ -424,6 +424,11 @@
       "version": 1
     },
     {
+      "description": "Optional EEAS Exposure Matrix assessment of one channel during a documented period. Record the state, basis, date and limitations in an Analyst Note. Leave unresolved channels untagged.",
+      "name": "fimi-exposure",
+      "version": 1
+    },
+    {
       "description": "Financial taxonomy to describe financial services, infrastructure and financial scope.",
       "name": "financial",
       "version": 7
