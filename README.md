@@ -399,6 +399,11 @@ This taxonomy aims to ballpark the expected amount of false positives. [Overview
 [file-type](https://github.com/MISP/misp-taxonomies/tree/main/file-type) :
 List of known file types. [Overview](https://www.misp-project.org/taxonomies.html#_file_type)
 
+### fimi-evidence
+
+[fimi-evidence](https://github.com/MISP/misp-taxonomies/tree/main/fimi-evidence) :
+Classify the scope and question of an individual FIMI judgment. A tag identifies what was assessed without asserting a finding, actor or level of confidence. [Overview](https://www.misp-project.org/taxonomies.html#_fimi_evidence)
+
 ### financial
 
 [financial](https://github.com/MISP/misp-taxonomies/tree/main/financial) :
