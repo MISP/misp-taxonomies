@@ -419,6 +419,11 @@
       "version": 1
     },
     {
+      "description": "Classify the scope and question of an individual FIMI judgment. A tag identifies what was assessed without asserting a finding, actor or level of confidence.",
+      "name": "fimi-evidence",
+      "version": 1
+    },
+    {
       "description": "Financial taxonomy to describe financial services, infrastructure and financial scope.",
       "name": "financial",
       "version": 7
@@ -935,5 +940,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261218"
+  "version": "20261220"
 }
