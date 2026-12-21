@@ -719,6 +719,11 @@ The seven roles seen in most ransomware incidents. [Overview](https://www.misp-p
 [retention](https://github.com/MISP/misp-taxonomies/tree/main/retention) :
 Add a retention time to events to automatically remove the IDS-flag on ip-dst or ip-src attributes. We calculate the time elapsed based on the date of the event. Supported time units are: d(ays), w(eeks), m(onths), y(ears). The numerical_value is just for sorting in the web-interface and is not used for calculations. [Overview](https://www.misp-project.org/taxonomies.html#_retention)
 
+### ripe-atlas
+
+[ripe-atlas](https://github.com/MISP/misp-taxonomies/tree/main/ripe-atlas) :
+Origin and collection status of RIPE Atlas measurements created or imported from MISP. [Overview](https://www.misp-project.org/taxonomies.html#_ripe_atlas)
+
 ### rsit
 
 [rsit](https://github.com/MISP/misp-taxonomies/tree/main/rsit) :
