@@ -3,6 +3,9 @@
   "description": "Origin and collection status of RIPE Atlas measurements created or imported from MISP.",
   "version": 2,
   "expanded": "RIPE Atlas",
+  "type": [
+    "attribute"
+  ],
   "predicates": [
     {
       "value": "status",
@@ -53,5 +56,6 @@
         }
       ]
     }
-  ]
+  ],
+  "uuid": "c24fb09f-8c1d-5db0-8fa1-cebf340f483b"
 }
