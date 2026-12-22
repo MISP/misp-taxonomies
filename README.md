@@ -539,6 +539,11 @@ The training setup further describes the training itself with the scoring, roles
 [interception-method](https://github.com/MISP/misp-taxonomies/tree/main/interception-method) :
 The interception method used to intercept traffic. [Overview](https://www.misp-project.org/taxonomies.html#_interception_method)
 
+### investigative-assessment
+
+[investigative-assessment](https://github.com/MISP/misp-taxonomies/tree/main/investigative-assessment) :
+Record the conclusion a cited investigation reached about one proposition under its own standard and scope. Keep source reliability, analyst confidence and procedural decisions separate. [Overview](https://www.misp-project.org/taxonomies.html#_investigative_assessment)
+
 ### ioc
 
 [ioc](https://github.com/MISP/misp-taxonomies/tree/main/ioc) :

@@ -594,6 +594,11 @@
       "version": 1
     },
     {
+      "description": "Record the conclusion a cited investigation reached about one proposition under its own standard and scope. Keep source reliability, analyst confidence and procedural decisions separate.",
+      "name": "investigative-assessment",
+      "version": 1
+    },
+    {
       "description": "An IOC classification to facilitate automation of malicious and non malicious artifacts",
       "name": "ioc",
       "version": 2
@@ -950,5 +955,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261220"
+  "version": "20261221"
 }
