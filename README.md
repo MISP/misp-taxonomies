@@ -879,6 +879,11 @@ Ce vocabulaire attribue des valeurs en pourcentage à certains énoncés de prob
 [vulnerability](https://github.com/MISP/misp-taxonomies/tree/main/vulnerability) :
 A taxonomy for describing vulnerabilities (software, hardware, or social) on different scales or with additional available information. [Overview](https://www.misp-project.org/taxonomies.html#_vulnerability)
 
+### whatoblock
+
+[whatoblock](https://github.com/MISP/misp-taxonomies/tree/main/whatoblock) :
+Verdicts and reasons of the whatoblock IP Intelligence API for IP addresses. [Overview](https://www.misp-project.org/taxonomies.html#_whatoblock)
+
 ### workflow
 
 [workflow](https://github.com/MISP/misp-taxonomies/tree/main/workflow) :
