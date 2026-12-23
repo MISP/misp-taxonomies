@@ -2,7 +2,7 @@
   "namespace": "workflow",
   "expanded": "workflow to support analysis",
   "description": "Workflow support language is a common language to support intelligence analysts to perform their analysis on data and information.",
-  "version": 15,
+  "version": 16,
   "predicates": [
     {
       "value": "todo",
@@ -16,6 +16,13 @@
       "description": "State are the different states of the information or data being tagged.",
       "exclusive": true,
       "uuid": "5fa3d134-bc5c-50f8-a78f-b0d67900ef8a"
+    },
+    {
+      "value": "four-eyes",
+      "expanded": "Four-eyes review",
+      "description": "Status of a review by a second analyst, independent of the author. Replace the previous review status when the decision changes. This status can coexist with the workflow state.",
+      "exclusive": true,
+      "uuid": "cba6bfcb-fc3d-4c8f-b285-9d6d6211bd0e"
     }
   ],
   "values": [
@@ -191,6 +198,29 @@
           "value": "release",
           "expanded": "Analyst approved the information to be released. Like a MISP event to be released and published.",
           "uuid": "1279a758-21f4-5f76-8d37-ad50ed446c8f"
+        }
+      ]
+    },
+    {
+      "predicate": "four-eyes",
+      "entry": [
+        {
+          "value": "requested",
+          "expanded": "Independent review requested",
+          "description": "The author has submitted the current work for review by another analyst. Keep the work incomplete until approved.",
+          "uuid": "566348fe-3a74-4f9b-9410-562c8833a92e"
+        },
+        {
+          "value": "changes-requested",
+          "expanded": "Changes requested by the reviewer",
+          "description": "The reviewer has returned the work for corrections. Request another review after making the changes.",
+          "uuid": "04f92d6f-3164-49bf-8c81-2443d7298902"
+        },
+        {
+          "value": "approved",
+          "expanded": "Approved by a second analyst",
+          "description": "An analyst other than the author has reviewed and approved the current work. Remove this approval after substantive changes and request a new review. Approval alone does not authorise publication.",
+          "uuid": "4548e92a-8ca1-4fe3-a73c-279accc79737"
         }
       ]
     }
