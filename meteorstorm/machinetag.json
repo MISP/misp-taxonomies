@@ -2,7 +2,7 @@
   "namespace": "meteorstorm",
   "expanded": "METEORSTORM",
   "description": "Multiple Environment Threat Evaluation of Resources Space Threats and Operational Risk to Missions (meteorstorm) taxonomy for modeling space, cyber, and multi-domain threats and resilience across five layers: Primary Capability Environment (PCE), Segment (SEG), Service (SVC), Asset (AST), and Analytic (AN).",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "PCE",
@@ -42,31 +42,31 @@
         {
           "value": "PCE-TE",
           "expanded": "Terrestrial Environment",
-          "description": "Surface-based operational zones on planetary bodies.",
+          "description": "Operational zones on or under land, on Earth or beyond.",
           "uuid": "2e5b0ff0-9591-5a10-b6ae-f6aaf9f0f6f7"
         },
         {
           "value": "PCE-AQ",
           "expanded": "Aquatic Environment",
-          "description": "Water-based operational zones, including but not limited to Earth's maritime domains.",
+          "description": "Operational zones on, in, or under water, including the seabed and water beneath land or ice, on Earth or any other planet or moon.",
           "uuid": "d35b820f-6a13-57e1-9e25-9f9f3b2a9f7d"
         },
         {
           "value": "PCE-AE",
           "expanded": "Aerial Environment",
-          "description": "Atmospheric operational zones spanning lower, upper, and near-space regions.",
+          "description": "Atmospheric operational zones spanning low-altitude, high-altitude, and near-space regions.",
           "uuid": "6f0a1a9a-2a8b-58e9-8b3b-6e6a0d6f1f77"
         },
         {
           "value": "PCE-OR",
           "expanded": "Orbital Environment",
-          "description": "Operational zones within planetary or satellite orbits.",
+          "description": "Operational zones in orbit around a planet or moon, or in Earth-Moon space.",
           "uuid": "a2a3b3a2-5d12-5d4a-9a0e-6a3a8e84a9b2"
         },
         {
           "value": "PCE-DS",
           "expanded": "Deep Space Environment",
-          "description": "Operational zones beyond planetary orbital regimes.",
+          "description": "Operational zones beyond Earth-Moon space, outside any planet or moon orbit.",
           "uuid": "d0b8b7e8-6a50-5f57-8a5c-7d2b9b2f1f1a"
         }
       ]
@@ -77,7 +77,7 @@
         {
           "value": "SEG-LA",
           "expanded": "Launch",
-          "description": "Surface-based services and assets for primary launch operations.",
+          "description": "Services and assets for primary launch operations, from land, water, or air.",
           "uuid": "9fd7e0b5-c6d6-5b0d-8a8e-9b7f4e0a7d2c"
         },
         {
@@ -89,7 +89,7 @@
         {
           "value": "SEG-GR",
           "expanded": "Ground",
-          "description": "Surface-based services and assets for primary platform operations, serving as the primary locus of control plane activity.",
+          "description": "Services and assets on or under land for primary platform operations, where most control plane activity takes place.",
           "uuid": "b7b0d4c2-3e0a-529e-8dd0-3f0a6d5c3a1f"
         },
         {
@@ -101,7 +101,7 @@
         {
           "value": "SEG-AQ",
           "expanded": "Aquatic",
-          "description": "Water-based services and assets for primary platform operations, not limited to Earth's maritime domains.",
+          "description": "Services and assets on, in, or under water, including the seabed and water beneath land or ice, on Earth or any other planet or moon, for primary platform operations.",
           "uuid": "2b6fdc2d-8a9e-5b1d-8f3b-8a0c2f4e1a5b"
         },
         {
@@ -125,13 +125,13 @@
         {
           "value": "SEG-SP",
           "expanded": "Space",
-          "description": "Services and assets operating in planetary or satellite orbits.",
+          "description": "Services and assets in orbit around a planet or moon, or in Earth-Moon space.",
           "uuid": "6d40517f-ae20-5d31-bd40-c3d4e5f60718"
         },
         {
           "value": "SEG-DE",
           "expanded": "Deep Space",
-          "description": "Services and assets operating beyond planetary orbital regimes.",
+          "description": "Services and assets beyond Earth-Moon space, outside any planet or moon orbit.",
           "uuid": "140a2c8d-4fd7-4ec3-b1c2-c78bb3de1c1d"
         }
       ]
@@ -218,7 +218,7 @@
         {
           "value": "AN-IOA",
           "expanded": "Indicator of Attack (IoA)",
-          "description": "Confirmed indication that a converged space system has been attacked.",
+          "description": "Confirmed indication that a converged space system is under attack.",
           "uuid": "c7b4b1b9-6c7b-5c2b-905e-2d9d1b1c8e40"
         },
         {
@@ -230,13 +230,13 @@
         {
           "value": "AN-DET",
           "expanded": "Detection Signature",
-          "description": "Validated and operational pattern, signal, or logic that triggers on contextualized threat behavior for a converged space system..",
+          "description": "Validated and operational pattern, signal, or logic that triggers on contextualized threat behavior for a converged space system.",
           "uuid": "e10b04f1-5e83-5be1-98ea-111a40a4b360"
         },
         {
           "value": "AN-RES",
           "expanded": "Resilience Measure",
-          "description": "Validated and operational protective capability ensuring converged space system resistance or recovery from confirmed threats.",
+          "description": "Protective capability, operational or planned for a future design, ensuring converged space system resistance or recovery from confirmed threats.",
           "uuid": "df8d24c7-6206-5689-b83e-dd287aa0ef12"
         }
       ]
