@@ -834,6 +834,11 @@
       "version": 1
     },
     {
+      "description": "Records when the originator expects information to become less sensitive. The tag alone never authorizes wider sharing or changes existing handling instructions.",
+      "name": "sensitivity-reduction",
+      "version": 1
+    },
+    {
       "description": "Sentinel indicator threat types.",
       "name": "sentinel-threattype",
       "version": 1

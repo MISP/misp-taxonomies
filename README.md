@@ -763,6 +763,11 @@ Flags describing the sample for isotopic data (C14, O18) [Overview](https://www.
 [scrippsco2-sampling-stations](https://github.com/MISP/misp-taxonomies/tree/main/scrippsco2-sampling-stations) :
 Sampling stations of the Scripps CO2 Program [Overview](https://www.misp-project.org/taxonomies.html#_scrippsco2_sampling_stations)
 
+### sensitivity-reduction
+
+[sensitivity-reduction](https://github.com/MISP/misp-taxonomies/tree/main/sensitivity-reduction) :
+Records when the originator expects information to become less sensitive. The tag alone never authorizes wider sharing or changes existing handling instructions. [Overview](https://www.misp-project.org/taxonomies.html#_sensitivity_reduction)
+
 ### sentinel-threattype
 
 [sentinel-threattype](https://github.com/MISP/misp-taxonomies/tree/main/sentinel-threattype) :
