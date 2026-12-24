@@ -1,0 +1,146 @@
+{
+  "namespace": "ai-provenance",
+  "expanded": "AI provenance",
+  "description": "Describe the role of generative AI in an individual artifact, the affected content and the evidence for that assessment.",
+  "version": 1,
+  "type": [
+    "attribute"
+  ],
+  "predicates": [
+    {
+      "value": "generation",
+      "expanded": "Role of generative AI",
+      "description": "Choose the best supported account of how this artifact was made. Omit this predicate if AI involvement is uncertain.",
+      "exclusive": true,
+      "uuid": "f42bef95-d4ac-4c8b-a4ff-6853b5aa867a"
+    },
+    {
+      "value": "content",
+      "expanded": "Affected content",
+      "description": "Identify the parts of the artifact to which the assessment applies. Select several when appropriate.",
+      "exclusive": false,
+      "uuid": "a14f0b84-2b9c-4869-812a-bb27b4ae05b2"
+    },
+    {
+      "value": "basis",
+      "expanded": "Basis of assessment",
+      "description": "Record each kind of evidence considered. An evidence tag alone expresses neither a conclusion nor a confidence level.",
+      "exclusive": false,
+      "uuid": "dbe3cb51-3dc7-419c-9db4-820522515e49"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "generation",
+      "entry": [
+        {
+          "value": "generated",
+          "expanded": "Generated content",
+          "description": "A model generated the substantive content of the artifact. A human may have directed or selected the result.",
+          "uuid": "3f707586-398b-47c7-86e2-eeb7208ff0d3"
+        },
+        {
+          "value": "edited",
+          "expanded": "AI edit of existing content",
+          "description": "A model transformed existing material, for example by translating a transcript or restoring part of an image.",
+          "uuid": "7ec92797-0781-42b1-afd4-bbf6d4b6c3b0"
+        },
+        {
+          "value": "composite",
+          "expanded": "Composite with generated content",
+          "description": "The artifact combines distinct generated and independently produced components, for example a recorded video with synthetic narration.",
+          "uuid": "7aa876f5-ebd2-40f0-93fe-07cbd3890c71"
+        },
+        {
+          "value": "unspecified",
+          "expanded": "AI involvement with unspecified role",
+          "description": "Evidence supports a generative AI contribution but does not establish which role it played.",
+          "uuid": "1aeabe4a-5211-4a3b-9048-10c1a826d936"
+        }
+      ]
+    },
+    {
+      "predicate": "content",
+      "entry": [
+        {
+          "value": "text",
+          "expanded": "Text",
+          "description": "Prose, captions, transcripts or other written language.",
+          "uuid": "44d2bc29-afcb-4c5f-baeb-b0f097388306"
+        },
+        {
+          "value": "code",
+          "expanded": "Code",
+          "description": "Source code or scripts.",
+          "uuid": "04b02edb-f30b-49bf-bc48-5be03f8e4901"
+        },
+        {
+          "value": "image",
+          "expanded": "Still image",
+          "description": "A still image or a region of an image.",
+          "uuid": "5876d256-c31d-45b0-ba98-0466a46c4750"
+        },
+        {
+          "value": "audio",
+          "expanded": "Audio",
+          "description": "Speech, music or other sounds.",
+          "uuid": "ff1d90fa-2265-433e-b18c-82ea7314f10d"
+        },
+        {
+          "value": "video",
+          "expanded": "Moving image",
+          "description": "A sequence of moving images. Tag a separately affected soundtrack as audio.",
+          "uuid": "968276fb-3ce1-4506-aafc-f6fafa56b99c"
+        },
+        {
+          "value": "other",
+          "expanded": "Other content",
+          "description": "Another kind of content. Describe it in the attribute comment.",
+          "uuid": "6a401d53-6137-4562-96e2-006cafeacbfd"
+        }
+      ]
+    },
+    {
+      "predicate": "basis",
+      "entry": [
+        {
+          "value": "generation-record",
+          "expanded": "Generation record",
+          "description": "A record of a generation or editing run links the action to the artifact.",
+          "uuid": "ae3c7feb-207b-469d-b682-bcc5d429792b"
+        },
+        {
+          "value": "content-credential",
+          "expanded": "Content credential",
+          "description": "A provenance manifest or signed content credential makes a claim about the artifact. Record validation results separately.",
+          "uuid": "d882edcb-8975-4034-82f0-2104eb35187e"
+        },
+        {
+          "value": "disclosure",
+          "expanded": "Direct disclosure",
+          "description": "The creator, publisher or service provider states how the content was made.",
+          "uuid": "fa27de5e-ee95-436c-96ff-7a7c234e1aa4"
+        },
+        {
+          "value": "source-report",
+          "expanded": "Source report",
+          "description": "A cited third party reports on the origin of the content.",
+          "uuid": "68699815-9d7c-4858-a1c0-b1879b366f1d"
+        },
+        {
+          "value": "forensic-analysis",
+          "expanded": "Forensic analysis",
+          "description": "An examination of the artifact or a comparison with known source material informs the assessment.",
+          "uuid": "5270ab88-08eb-4634-a1b4-3b77530e4e69"
+        },
+        {
+          "value": "detector",
+          "expanded": "Automated detector",
+          "description": "An automated detector supplied an estimate. Record the tool, version and limitations. A score alone cannot establish origin.",
+          "uuid": "749d7892-ba70-4014-bd77-998a68a59c35"
+        }
+      ]
+    }
+  ],
+  "uuid": "13c33c6e-413d-4694-bf34-fec0d13e413d"
+}
