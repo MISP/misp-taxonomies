@@ -954,6 +954,11 @@
       "version": 7
     },
     {
+      "description": "Verdicts and reasons of the whatoblock IP Intelligence API for IP addresses.",
+      "name": "whatoblock",
+      "version": 1
+    },
+    {
       "description": "Workflow support language is a common language to support intelligence analysts to perform their analysis on data and information.",
       "name": "workflow",
       "version": 16
