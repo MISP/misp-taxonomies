@@ -89,6 +89,10 @@ A list of standalone definitions for each type of bias. Aggregate terms that are
 [ai-computer-assisted](https://github.com/MISP/misp-taxonomies/tree/main/ai-computer-assisted) :
 Taxonomy describing the level of AI assistance and the level of review/update involved in the creation of an intelligence package or event. [Overview](https://www.misp-project.org/taxonomies.html#_ai_computer_assisted)
 
+### ai-provenance
+
+[ai-provenance](ai-provenance/) — Describe the role of generative AI in an individual artifact, the affected content and the evidence for that assessment.
+
 ### ai-safety-benchmark
 
 [ai-safety-benchmark](https://github.com/MISP/misp-taxonomies/tree/main/ai-safety-benchmark) :
