@@ -844,6 +844,11 @@
       "version": 1
     },
     {
+      "description": "Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.",
+      "name": "sewf",
+      "version": 1
+    },
+    {
       "description": "Threat taxonomy in the scope of securing smart airports by ENISA. https://www.enisa.europa.eu/publications/securing-smart-airports",
       "name": "smart-airports-threats",
       "version": 1
@@ -965,5 +970,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261224"
+  "version": "20261228"
 }

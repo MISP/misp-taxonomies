@@ -773,6 +773,11 @@ Records when the originator expects information to become less sensitive. The ta
 [sentinel-threattype](https://github.com/MISP/misp-taxonomies/tree/main/sentinel-threattype) :
 Sentinel indicator threat types. [Overview](https://www.misp-project.org/taxonomies.html#_sentinel_threattype)
 
+### sewf
+
+[sewf](./sewf) :
+Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.
+
 ### smart-airports-threats
 
 [smart-airports-threats](https://github.com/MISP/misp-taxonomies/tree/main/smart-airports-threats) :
