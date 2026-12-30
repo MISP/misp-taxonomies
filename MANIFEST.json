@@ -84,6 +84,11 @@
       "version": 1
     },
     {
+      "description": "Describe the role of generative AI in an individual artifact, the affected content and the evidence for that assessment.",
+      "name": "ai-provenance",
+      "version": 1
+    },
+    {
       "description": "AI safety benchmark v0.5, that has been created by the MLCommons AI Safety Working Group (WG)",
       "name": "ai-safety-benchmark",
       "version": 2
@@ -401,7 +406,7 @@
     {
       "description": "Exercise is a taxonomy to describe if the information is part of one or more cyber or crisis exercise.",
       "name": "exercise",
-      "version": 16
+      "version": 17
     },
     {
       "description": "Reasons why an event has been extended. This taxonomy must be used on the extended event. The competitive analysis aspect is from Psychology of Intelligence Analysis by Richard J. Heuer, Jr. ref:http://www.foo.be/docs/intelligence/PsychofIntelNew.pdf",
@@ -421,6 +426,16 @@
     {
       "description": "List of known file types.",
       "name": "file-type",
+      "version": 1
+    },
+    {
+      "description": "Classify the scope and question of an individual FIMI judgment. A tag identifies what was assessed without asserting a finding, actor or level of confidence.",
+      "name": "fimi-evidence",
+      "version": 1
+    },
+    {
+      "description": "Optional EEAS Exposure Matrix assessment of one channel during a documented period. Record the state, basis, date and limitations in an Analyst Note. Leave unresolved channels untagged.",
+      "name": "fimi-exposure",
       "version": 1
     },
     {
@@ -589,6 +604,11 @@
       "version": 1
     },
     {
+      "description": "Record the conclusion a cited investigation reached about one proposition under its own standard and scope. Keep source reliability, analyst confidence and procedural decisions separate.",
+      "name": "investigative-assessment",
+      "version": 1
+    },
+    {
       "description": "An IOC classification to facilitate automation of malicious and non malicious artifacts",
       "name": "ioc",
       "version": 2
@@ -631,7 +651,7 @@
     {
       "description": "Multiple Environment Threat Evaluation of Resources Space Threats and Operational Risk to Missions (meteorstorm) taxonomy for modeling space, cyber, and multi-domain threats and resilience across five layers: Primary Capability Environment (PCE), Segment (SEG), Service (SVC), Asset (AST), and Analytic (AN).",
       "name": "meteorstorm",
-      "version": 2
+      "version": 3
     },
     {
       "description": "classification for the identification of type of misinformation among websites. Source:False, Misleading, Clickbait-y, and/or Satirical News Sources by Melissa Zimdars 2019",
@@ -779,6 +799,11 @@
       "version": 4
     },
     {
+      "description": "Origin and collection status of RIPE Atlas measurements created or imported from MISP.",
+      "name": "ripe-atlas",
+      "version": 2
+    },
+    {
       "description": "Reference Security Incident Classification Taxonomy",
       "name": "rsit",
       "version": 1003
@@ -814,8 +839,18 @@
       "version": 1
     },
     {
+      "description": "Records when the originator expects information to become less sensitive. The tag alone never authorizes wider sharing or changes existing handling instructions.",
+      "name": "sensitivity-reduction",
+      "version": 1
+    },
+    {
       "description": "Sentinel indicator threat types.",
       "name": "sentinel-threattype",
+      "version": 1
+    },
+    {
+      "description": "Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.",
+      "name": "sewf",
       "version": 1
     },
     {
@@ -936,9 +971,9 @@
     {
       "description": "Workflow support language is a common language to support intelligence analysts to perform their analysis on data and information.",
       "name": "workflow",
-      "version": 15
+      "version": 16
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261223"
+  "version": "20261230"
 }
