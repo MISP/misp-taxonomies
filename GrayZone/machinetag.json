@@ -1,7 +1,7 @@
 {
   "namespace": "GrayZone",
   "description": "Gray Zone of Active defense includes all elements which lay between reactive defense elements and offensive operations. It does fill the gray spot between them. Taxo may be used for active defense planning or modeling.",
-  "version": 3,
+  "version": 4,
   "predicates": [
     {
       "value": "Adversary Emulation",
@@ -193,7 +193,7 @@
         },
         {
           "value": "Counterintel Defensive - Deterrence",
-          "expanded": "Deterrende in cyber space as part of strategy",
+          "expanded": "Deterrence in cyber space as part of strategy",
           "description": "Aims to discourage adversary actions by demonstrating strong protective measures and potential consequences.",
           "uuid": "e7c1108e-66e7-5f4a-989d-e934383f5695"
         },

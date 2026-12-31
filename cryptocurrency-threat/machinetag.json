@@ -1,7 +1,7 @@
 {
   "namespace": "cryptocurrency-threat",
   "description": "Threats targeting cryptocurrency, based on CipherTrace report.",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "SIM Swapping",
@@ -35,7 +35,7 @@
     },
     {
       "value": "Lightning Network Transactions",
-      "expanded": "Enable anonymous bitcoin transactions by going \"off-chain,\" and cannow scale to $2,150,000.",
+      "expanded": "Enable anonymous bitcoin transactions by going \"off-chain,\" and can now scale to $2,150,000.",
       "uuid": "1c53cf31-5d56-5147-96b0-697e7929462d"
     },
     {

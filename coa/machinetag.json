@@ -1,7 +1,7 @@
 {
   "namespace": "coa",
   "description": "Course of action taken within organization to discover, detect, deny, disrupt, degrade, deceive and/or destroy an attack.",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "discover",
@@ -99,7 +99,7 @@
         },
         {
           "value": "database",
-          "expanded": "Searched historcial database logs.",
+          "expanded": "Searched historical database logs.",
           "colour": "#0092b9",
           "uuid": "06079062-3fe1-5d59-aa70-c9240223cc45"
         },
