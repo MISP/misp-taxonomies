@@ -1,7 +1,7 @@
 {
   "namespace": "deception",
   "description": "Deception is an important component of information operations, valuable for both offense and defense. ",
-  "version": 1,
+  "version": 2,
   "refs": [
     "https://faculty.nps.edu/ncrowe/rowe_iciw06.htm"
   ],
@@ -63,7 +63,7 @@
         {
           "value": "location-at",
           "expanded": "Location at",
-          "description": "Location where something occured",
+          "description": "Location where something occurred",
           "uuid": "2dacfb4d-d53b-5d77-8d7d-db98f62fd94e"
         },
         {
@@ -203,13 +203,13 @@
         {
           "value": "accompaniment",
           "expanded": "Accompaniment",
-          "description": "An additionnal object associated with the action",
+          "description": "An additional object associated with the action",
           "uuid": "d42e6701-5b53-596b-b17c-2ac1e5a39ed2"
         },
         {
           "value": "content",
           "expanded": "Content",
-          "description": "What is contained by th eaction object",
+          "description": "What is contained by the action object",
           "uuid": "fd8505d7-eab1-5a5f-a242-564703bd1527"
         },
         {
@@ -227,7 +227,7 @@
         {
           "value": "measure",
           "expanded": "Measure",
-          "description": "The mesurement associated with the action. Deception in measure (the amount of data) is important in denial-of-service attacks and can also done defensively by swamping the attacker with data.",
+          "description": "The measurement associated with the action. Deception in measure (the amount of data) is important in denial-of-service attacks and can also done defensively by swamping the attacker with data.",
           "uuid": "7a3df7bd-2165-5475-89bf-8454acaa2bcb"
         },
         {

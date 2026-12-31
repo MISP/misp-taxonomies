@@ -1,11 +1,11 @@
 {
   "namespace": "cti",
   "description": "Cyber Threat Intelligence cycle to control workflow state of your process.",
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "planning",
-      "description": "CTI requirementes being generated.",
+      "description": "CTI requirements being generated.",
       "expanded": "Phase",
       "uuid": "405f1c7c-a209-5eb6-979a-061813ab3c93"
     },

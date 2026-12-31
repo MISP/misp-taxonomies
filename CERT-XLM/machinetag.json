@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "namespace": "CERT-XLM",
   "description": "CERT-XLM Security Incident Classification.",
   "values": [
@@ -131,7 +131,7 @@
         {
           "value": "unprivileged-account-compromise",
           "expanded": "Unprivileged Account Compromise",
-          "description": "A successful compromise of a system or application (service). This can have been caused remotely by a known or new vulnerability, but also by an unauthorized local access. The intruded did not achieve to escale his privileges locally. ",
+          "description": "A successful compromise of a system or application (service). This can have been caused remotely by a known or new vulnerability, but also by an unauthorized local access. The intruded did not achieve to escalate his privileges locally. ",
           "uuid": "16168ae4-9e1f-59a3-9cdc-75e90b510281"
         },
         {

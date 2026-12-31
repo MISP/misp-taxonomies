@@ -1,7 +1,7 @@
 {
   "namespace": "phishing",
   "description": "Taxonomy to classify phishing attacks including techniques, collection mechanisms and analysis status.",
-  "version": 5,
+  "version": 6,
   "predicates": [
     {
       "value": "techniques",
@@ -265,7 +265,7 @@
         },
         {
           "value": "commitment-reciprocation-consistency",
-          "expanded": "People feel more confident in their decision once they commit (publically) to a specific action and need to follow it through until the end. This is true whether in the workplace, or in a situation when their action is illegal. People have tendency to believe what others say and need, and they want to appear consistent in what they do, for instance, when they owe a favour. There is an automatic response of repaying a favour.",
+          "expanded": "People feel more confident in their decision once they commit (publicly) to a specific action and need to follow it through until the end. This is true whether in the workplace, or in a situation when their action is illegal. People have tendency to believe what others say and need, and they want to appear consistent in what they do, for instance, when they owe a favour. There is an automatic response of repaying a favour.",
           "uuid": "7c287b94-0718-54bd-bf50-37e04742be56"
         },
         {

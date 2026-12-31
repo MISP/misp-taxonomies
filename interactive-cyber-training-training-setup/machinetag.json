@@ -1,7 +1,7 @@
 {
   "namespace": "interactive-cyber-training-training-setup",
   "description": "The training setup further describes the training itself with the scoring, roles, the training mode as well as the customization level.",
-  "version": 1,
+  "version": 2,
   "refs": [
     "https://arxiv.org/abs/2101.05538"
   ],
@@ -45,13 +45,13 @@
         {
           "value": "assessment-static",
           "expanded": "Assessment: Static",
-          "description": "The scoring in this variant relies on the static setting of different scores for tasks and objectives, possibly incluing a degree of difficulty as well.",
+          "description": "The scoring in this variant relies on the static setting of different scores for tasks and objectives, possibly including a degree of difficulty as well.",
           "uuid": "165856e3-2284-5c20-b9e9-3c9bd99a2655"
         },
         {
           "value": "assessment-dynamic",
           "expanded": "Assessment: Dynamic",
-          "description": "The scoring in this variant is set dynamically using mathematical functions or dynamic methods such as teh Elo Rating System.",
+          "description": "The scoring in this variant is set dynamically using mathematical functions or dynamic methods such as the Elo Rating System.",
           "uuid": "c883b998-0120-53f5-86f3-63b8b0f1ae46"
         },
         {

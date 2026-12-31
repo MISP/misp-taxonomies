@@ -1,7 +1,7 @@
 {
   "namespace": "extended-event",
   "description": "Reasons why an event has been extended. This taxonomy must be used on the extended event. The competitive analysis aspect is from Psychology of Intelligence Analysis by Richard J. Heuer, Jr. ref:http://www.foo.be/docs/intelligence/PsychofIntelNew.pdf",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "competitive-analysis",
@@ -57,7 +57,7 @@
         {
           "value": "role-playing",
           "expanded": "Role playing",
-          "description": "Is a competitive analysis of role playing type. Role playing is commonly used to overcome con- straints and inhibitions that limit the range of one’s thinking. Playing a role changes “where you sit.” It also gives one license to think and act differently.",
+          "description": "Is a competitive analysis of role playing type. Role playing is commonly used to overcome constraints and inhibitions that limit the range of one’s thinking. Playing a role changes “where you sit.” It also gives one license to think and act differently.",
           "uuid": "f5bf4f1f-eab7-5aa7-98a1-7357dc68893f"
         },
         {

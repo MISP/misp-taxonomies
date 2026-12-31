@@ -632,7 +632,7 @@
         {
           "value": "programmable-logic-controller",
           "expanded": "Programmable Logic Controller (PLC)",
-          "description": "1. Computing device with user-programmable memory to storing instructions to operate a physical process.\\n\\n 2.Various PLC types for different processses",
+          "description": "1. Computing device with user-programmable memory to storing instructions to operate a physical process.\\n\\n 2.Various PLC types for different processes",
           "uuid": "81ab9fff-e253-53cd-b31f-b20fc0804448"
         },
         {
@@ -679,7 +679,7 @@
     "https://www.isa.org/isa99/",
     "https://www.isa.org/intech/201810standards/"
   ],
-  "version": 1,
+  "version": 2,
   "description": "FIRST.ORG CTI SIG - MISP Proposal for ICS/OT Threat Attribution (IOC) Project",
   "expanded": "Industrial Control System (ICS)",
   "namespace": "ics",
