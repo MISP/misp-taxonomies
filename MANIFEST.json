@@ -11,7 +11,7 @@
     {
       "description": "DFRLab Dichotomies of Disinformation.",
       "name": "DFRLab-dichotomies-of-disinformation",
-      "version": 1
+      "version": 2
     },
     {
       "description": "The Detection Maturity Level (DML) model is a capability maturity model for referencing ones maturity in detecting cyber attacks.  It's designed for organizations who perform intel-driven detection and response and who put an emphasis on having a mature detection program.",
@@ -946,7 +946,7 @@
     {
       "description": "Vocabulary for Event Recording and Incident Sharing (VERIS)",
       "name": "veris",
-      "version": 2
+      "version": 3
     },
     {
       "description": "VMRay taxonomies to map VMRay Thread Identifier scores and artifacts.",
@@ -970,5 +970,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261228"
+  "version": "20261231"
 }

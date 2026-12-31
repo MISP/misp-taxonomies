@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "namespace": "DFRLab-dichotomies-of-disinformation",
   "description": "DFRLab Dichotomies of Disinformation.",
   "refs": [
@@ -366,7 +366,7 @@
         },
         {
           "value": "FK",
-          "expanded": "Faeroe Islands",
+          "expanded": "Falkland Islands (Malvinas)",
           "uuid": "cd8b7b8b-71ab-5aa6-8a81-61f8b2a4b602"
         },
         {
@@ -376,7 +376,7 @@
         },
         {
           "value": "FO",
-          "expanded": "Falkland Islands (Malvinas)",
+          "expanded": "Faroe Islands",
           "uuid": "dd1058e2-294e-54ea-b332-84a58a4183f7"
         },
         {
@@ -536,7 +536,7 @@
         },
         {
           "value": "IO",
-          "expanded": "British Virgin Islands",
+          "expanded": "British Indian Ocean Territory",
           "uuid": "7fe6dc55-f5c0-51ef-9af2-b95f639ecaa4"
         },
         {
@@ -1626,7 +1626,7 @@
         },
         {
           "value": "FK",
-          "expanded": "Faeroe Islands",
+          "expanded": "Falkland Islands (Malvinas)",
           "uuid": "87a6c738-8322-5c3e-8fd1-a1088b11b934"
         },
         {
@@ -1636,7 +1636,7 @@
         },
         {
           "value": "FO",
-          "expanded": "Falkland Islands (Malvinas)",
+          "expanded": "Faroe Islands",
           "uuid": "6b0edb4c-9510-56f5-9434-2419e63adf3a"
         },
         {
@@ -1796,7 +1796,7 @@
         },
         {
           "value": "IO",
-          "expanded": "British Virgin Islands",
+          "expanded": "British Indian Ocean Territory",
           "uuid": "36937650-a3bd-5ad2-830f-d031f556125d"
         },
         {
