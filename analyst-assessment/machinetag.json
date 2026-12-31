@@ -254,13 +254,13 @@
     },
     {
       "description": "The analyst experience expressed to web application security in years range in the field tagged.",
-      "expanded": "Experience",
+      "expanded": "Web experience",
       "value": "web-experience",
       "uuid": "6d22214d-7353-5bd8-83a7-aa1aa8cce80e"
     },
     {
       "description": "The analyst experience related to cryptography expressed in years range in the field tagged.",
-      "expanded": "Experience",
+      "expanded": "Crypto experience",
       "value": "crypto-experience",
       "uuid": "e115a856-b508-54f5-9141-9896474f7409"
     }
@@ -269,7 +269,7 @@
     "org",
     "user"
   ],
-  "version": 4,
+  "version": 5,
   "description": "A series of assessment predicates describing the analyst capabilities to perform analysis. These assessment can be assigned by the analyst him/herself or by another party evaluating the analyst.",
   "expanded": "Analyst (Self) Assessment",
   "namespace": "analyst-assessment",

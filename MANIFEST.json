@@ -101,7 +101,7 @@
     {
       "description": "A series of assessment predicates describing the analyst capabilities to perform analysis. These assessment can be assigned by the analyst him/herself or by another party evaluating the analyst.",
       "name": "analyst-assessment",
-      "version": 4
+      "version": 5
     },
     {
       "description": "Taxonomy for anti-piracy",
@@ -381,7 +381,7 @@
     {
       "description": "This taxonomy was designed to describe the type of events",
       "name": "europol-event",
-      "version": 1
+      "version": 2
     },
     {
       "description": "This taxonomy was designed to describe the type of incidents by class.",
@@ -536,7 +536,7 @@
     {
       "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) v2.0 Policy",
       "name": "iep2-policy",
-      "version": 1
+      "version": 2
     },
     {
       "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) v2.0 Reference",
@@ -741,7 +741,7 @@
     {
       "description": "Penetration test (pentest) classification.",
       "name": "pentest",
-      "version": 3
+      "version": 4
     },
     {
       "description": "Le Protocole des feux de circulation (PFC) est basé sur le standard « Traffic Light Protocol (TLP) » conçu par le FIRST. Il a pour objectif d’informer sur les limites autorisées pour la diffusion des informations. Il est classé selon des codes de couleurs.",
@@ -901,7 +901,7 @@
     {
       "description": "An overview of some of the known attacks related to DNS as described by Torabi, S., Boukhtouta, A., Assi, C., & Debbabi, M. (2018) in Detecting Internet Abuse by Analyzing Passive DNS Traffic: A Survey of Implemented Systems. IEEE Communications Surveys & Tutorials, 1–1. doi:10.1109/comst.2018.2849614",
       "name": "threats-to-dns",
-      "version": 1
+      "version": 2
     },
     {
       "description": "The Traffic Light Protocol (TLP) (v2.0) was created to facilitate greater sharing of potentially sensitive information and more effective collaboration. Information sharing happens from an information source, towards one or more recipients. TLP is a set of four standard labels (a fifth label is included in amber to limit the diffusion) used to indicate the sharing boundaries to be applied by the recipients. Only labels listed in this standard are considered valid by FIRST. This taxonomy includes additional labels for backward compatibility which are no more validated by FIRST SIG.",
@@ -970,5 +970,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261228"
+  "version": "20261231"
 }

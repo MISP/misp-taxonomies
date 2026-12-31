@@ -2,7 +2,7 @@
   "namespace": "threats-to-dns",
   "expanded": "Threats to DNS",
   "description": "An overview of some of the known attacks related to DNS as described by Torabi, S., Boukhtouta, A., Assi, C., & Debbabi, M. (2018) in Detecting Internet Abuse by Analyzing Passive DNS Traffic: A Survey of Implemented Systems. IEEE Communications Surveys & Tutorials, 1–1. doi:10.1109/comst.2018.2849614",
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "dns-protocol-attacks",
@@ -122,8 +122,8 @@
         },
         {
           "value": "covert-channels-malicious-payload-distribution",
-          "expanded": "Covert channels - Malicious DNS tunneling",
-          "description": "Covert channels - Malicious DNS tunneling",
+          "expanded": "Covert channels - Malicious payload distribution",
+          "description": "Covert channels - Malicious payload distribution",
           "uuid": "2d3b2189-585a-5cb7-8e19-4ffcdc734eb0"
         },
         {
