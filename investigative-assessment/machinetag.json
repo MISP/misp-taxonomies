@@ -1,0 +1,56 @@
+{
+  "namespace": "investigative-assessment",
+  "expanded": "Investigative assessment",
+  "description": "Record the conclusion a cited investigation reached about one proposition under its own standard and scope. Keep source reliability, analyst confidence and procedural decisions separate.",
+  "version": 1,
+  "type": [
+    "attribute"
+  ],
+  "refs": [
+    "https://www.justice.gov/archives/sco/file/1373816/dl?inline=#page=10",
+    "https://www.justice.gov/archives/sco/file/1373816/dl?inline=#page=18",
+    "https://www.justice.gov/archives/sco/file/1373816/dl?inline=#page=213",
+    "https://www.justice.gov/archives/sco/file/1373816/dl?inline=#page=394"
+  ],
+  "predicates": [
+    {
+      "value": "conclusion",
+      "expanded": "Conclusion on a proposition",
+      "description": "Apply only to an explicit finding about one proposition. Retain the source, date, exact scope and standard. Leave untagged when the source is silent or ambiguous.",
+      "exclusive": true,
+      "uuid": "bc2ade76-9b2f-4d67-a5fe-5bebf08c04ed"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "conclusion",
+      "entry": [
+        {
+          "value": "established",
+          "expanded": "Established",
+          "description": "The source explicitly finds that the evidence establishes the proposition within the stated scope.",
+          "uuid": "63ac3f29-0dca-4d8c-b837-b4b002d9f2e4"
+        },
+        {
+          "value": "not-established",
+          "expanded": "Not established",
+          "description": "The source explicitly finds that the evidence falls short of establishing the proposition. Evidence may exist on either side. This conclusion alone does not establish the opposite.",
+          "uuid": "410bdaf2-cabc-4f9a-8ea8-92dbeb792aaf"
+        },
+        {
+          "value": "refuted",
+          "expanded": "Refuted",
+          "description": "The source explicitly finds the proposition false on the evidence. A failed search or a decision against prosecution is insufficient.",
+          "uuid": "1d3e9090-ee47-4f34-a5a0-777921d66400"
+        },
+        {
+          "value": "no-determination",
+          "expanded": "No determination made",
+          "description": "The source explicitly leaves the question undecided, for example because of a mandate or policy limit. Do not infer this from redaction or silence.",
+          "uuid": "3f701ebb-ea54-494e-a9a5-628f2835c079"
+        }
+      ]
+    }
+  ],
+  "uuid": "6a94390e-9796-415e-a58e-4f2ef0b44ea7"
+}

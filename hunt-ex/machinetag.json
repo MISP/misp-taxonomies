@@ -2,7 +2,7 @@
   "namespace": "hunt-ex",
   "expanded": "Hunt Exchange Taxonomy",
   "description": "High-level, human-readable classification of a hunt's approach, provenance and outcome, designed for cross-organisation search and dashboards at ISAC / sector level. Detailed structured data lives in the threat-hunt-context, threat-hunt-hypothesis, threat-hunt-query and threat-hunt-finding objects; lifecycle uses workflow:state. Vocabulary is compatible with the PEAK framework (Splunk / Cisco Talos) and TaHiTI (NVB / FI-ISAC). Pair with existing taxonomies rather than duplicating them: use tlp and PAP for sharing, admiralty-scale and estimative-language for confidence and source reliability, cti-evaluation for CTI quality, priority-level for triage, DML for detection abstraction level, kill-chain / unified-kill-chain for phase, and the mitre-attack-pattern galaxy for technique mapping.",
-  "version": 4,
+  "version": 5,
   "uuid": "989ddd32-bd8e-47ca-9ebf-d5abc000cdd6",
   "predicates": [
     {
@@ -410,6 +410,20 @@
           "description": "Devo LINQ query language.",
           "colour": "#5b8def",
           "uuid": "8f9905da-db41-4fd6-9b03-b48023b79a6f"
+        },
+        {
+          "value": "mispql",
+          "expanded": "MispQL (MISP)",
+          "description": "MispQL, the SQL-like query language for searching a MISP instance's events, attributes, objects and galaxies (https://github.com/MISP/MispQL). Use it for hunts that pull indicators or context from MISP itself.",
+          "colour": "#5b8def",
+          "uuid": "852aa51d-f20c-4a32-9767-3cd4296e7d5e"
+        },
+        {
+          "value": "storm",
+          "expanded": "Storm (Vertex Synapse)",
+          "description": "Storm, the query language of the Vertex Synapse threat-intelligence platform.",
+          "colour": "#5b8def",
+          "uuid": "c686daa9-1684-4d8c-87e0-09e3ba7fd924"
         },
         {
           "value": "sql",
