@@ -1,7 +1,7 @@
 {
   "namespace": "veris",
   "description": "Vocabulary for Event Recording and Incident Sharing (VERIS)",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "confidence",
@@ -976,7 +976,7 @@
         },
         {
           "value": "FK",
-          "expanded": "Faeroe Islands",
+          "expanded": "Falkland Islands (Malvinas)",
           "uuid": "15c2c7c0-54a9-56ad-ab4b-a4fdbed52cc7"
         },
         {
@@ -986,7 +986,7 @@
         },
         {
           "value": "FO",
-          "expanded": "Falkland Islands (Malvinas)",
+          "expanded": "Faroe Islands",
           "uuid": "caea1c04-9e12-5de0-93b4-29652dcea86e"
         },
         {
@@ -1146,7 +1146,7 @@
         },
         {
           "value": "IO",
-          "expanded": "British Virgin Islands",
+          "expanded": "British Indian Ocean Territory",
           "uuid": "0887d71c-a5e5-55fd-b978-d61bc0cf1612"
         },
         {
@@ -3251,7 +3251,7 @@
         },
         {
           "value": "FK",
-          "expanded": "Faeroe Islands",
+          "expanded": "Falkland Islands (Malvinas)",
           "uuid": "4133f6ed-e6f8-5b5a-8fd9-47a844204f00"
         },
         {
@@ -3261,7 +3261,7 @@
         },
         {
           "value": "FO",
-          "expanded": "Falkland Islands (Malvinas)",
+          "expanded": "Faroe Islands",
           "uuid": "051d48de-4d25-5a4f-9ba5-3cce8af7b14f"
         },
         {
@@ -3421,7 +3421,7 @@
         },
         {
           "value": "IO",
-          "expanded": "British Virgin Islands",
+          "expanded": "British Indian Ocean Territory",
           "uuid": "38169a8a-5be1-5010-8aea-0cbbbbfd2dbc"
         },
         {
@@ -5956,7 +5956,7 @@
         },
         {
           "value": "FK",
-          "expanded": "Faeroe Islands",
+          "expanded": "Falkland Islands (Malvinas)",
           "uuid": "134cc714-df4f-5580-b4d2-97e874ec999f"
         },
         {
@@ -5966,7 +5966,7 @@
         },
         {
           "value": "FO",
-          "expanded": "Falkland Islands (Malvinas)",
+          "expanded": "Faroe Islands",
           "uuid": "06f874a6-1dd4-5371-85fa-7528b6459839"
         },
         {
@@ -6126,7 +6126,7 @@
         },
         {
           "value": "IO",
-          "expanded": "British Virgin Islands",
+          "expanded": "British Indian Ocean Territory",
           "uuid": "3cee632c-cd26-5501-9599-26d3c03f22d3"
         },
         {
@@ -7561,7 +7561,7 @@
         },
         {
           "value": "FK",
-          "expanded": "Faeroe Islands",
+          "expanded": "Falkland Islands (Malvinas)",
           "uuid": "b3ee8111-714e-5772-8c04-24072a8858a5"
         },
         {
@@ -7571,7 +7571,7 @@
         },
         {
           "value": "FO",
-          "expanded": "Falkland Islands (Malvinas)",
+          "expanded": "Faroe Islands",
           "uuid": "06c1e22b-6cd8-5504-83e9-e4fc697da423"
         },
         {
@@ -7731,7 +7731,7 @@
         },
         {
           "value": "IO",
-          "expanded": "British Virgin Islands",
+          "expanded": "British Indian Ocean Territory",
           "uuid": "911482de-e5df-534f-8692-c4a36c3b54e7"
         },
         {
