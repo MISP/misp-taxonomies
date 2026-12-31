@@ -1,0 +1,60 @@
+{
+  "namespace": "sensitivity-reduction",
+  "expanded": "Information sensitivity reduction",
+  "description": "Records when the originator expects information to become less sensitive. The tag alone never authorizes wider sharing or changes existing handling instructions.",
+  "version": 1,
+  "type": [
+    "event",
+    "attribute"
+  ],
+  "refs": [
+    "https://github.com/MISP/misp-taxonomies/issues/91"
+  ],
+  "predicates": [
+    {
+      "value": "condition",
+      "expanded": "Condition for reduced sensitivity",
+      "exclusive": true,
+      "description": "Select one condition per item. Record the UTC deadline, verifiable external event or both in the accompanying handling instructions. An absent tag means the originator has made no statement.",
+      "uuid": "2ead4ebd-86cc-5ffd-84e7-c745ce20bd3d"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "condition",
+      "entry": [
+        {
+          "value": "time",
+          "expanded": "After a specified time",
+          "description": "Sensitivity is expected to decrease once the stated deadline passes. Express a waiting period as a deadline calculated from its agreed starting point.",
+          "uuid": "5e2725d9-9491-59d9-a18d-de7710eabfb2"
+        },
+        {
+          "value": "external-event",
+          "expanded": "After an external event",
+          "description": "Sensitivity is expected to decrease once the named external event is confirmed, such as publication of a vendor advisory.",
+          "uuid": "011403c3-1dc7-580e-acd8-96d4e5bb5e12"
+        },
+        {
+          "value": "both",
+          "expanded": "After both conditions are met",
+          "description": "The deadline must pass and the external event must be confirmed. Whichever happens last determines when sensitivity is expected to decrease.",
+          "uuid": "65976e4e-948f-577b-a5b0-4ae103819ed2"
+        },
+        {
+          "value": "either",
+          "expanded": "After either condition is met",
+          "description": "Sensitivity is expected to decrease as soon as the deadline passes or the external event is confirmed, whichever happens first.",
+          "uuid": "c35051d4-da5e-5679-9796-4ff950d19b97"
+        },
+        {
+          "value": "none",
+          "expanded": "No reduction expected",
+          "description": "The originator explicitly expects no reduction in sensitivity. Do not infer this from missing instructions.",
+          "uuid": "c609ad78-5636-5ad8-88db-2989968a8a31"
+        }
+      ]
+    }
+  ],
+  "uuid": "28111191-649e-5efb-8e1e-9b83297bbc9f"
+}

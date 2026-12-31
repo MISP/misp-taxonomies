@@ -29,6 +29,11 @@
       "version": 3
     },
     {
+      "description": "Classifying IP indicators using AbuseIPDB report.",
+      "name": "abuseipdb",
+      "version": 1
+    },
+    {
       "description": "The access method used to remotely access a system.",
       "name": "access-method",
       "version": 1
@@ -76,6 +81,11 @@
     {
       "description": "Taxonomy describing the level of AI assistance and the level of review/update involved in the creation of an intelligence package or event.",
       "name": "ai-computer-assisted",
+      "version": 1
+    },
+    {
+      "description": "Describe the role of generative AI in an individual artifact, the affected content and the evidence for that assessment.",
+      "name": "ai-provenance",
       "version": 1
     },
     {
@@ -239,9 +249,9 @@
       "version": 1
     },
     {
-      "description": "Criminal motivation and content detection the dark web: A categorisation model for law enforcement. ref: Janis Dalins, Campbell Wilson, Mark Carman. Taxonomy updated by MISP Project and extended by the JRC (Joint Research Centre) of the European Commission.",
+      "description": "Criminal motivation and content detection the dark web: A categorisation model for law enforcement. ref: Janis Dalins, Campbell Wilson, Mark Carman. Taxonomy updated by MISP Project and extended by the JRC (Joint Research Centre) of the European Commission, and subsequently re-extended by the Cátedra Ada Byron UAH-INCIBE.",
       "name": "dark-web",
-      "version": 11
+      "version": 12
     },
     {
       "description": "Data classification for data potentially at risk of exfiltration based on table 2.1 of Solving Cyber Risk book.",
@@ -391,7 +401,7 @@
     {
       "description": "Exercise is a taxonomy to describe if the information is part of one or more cyber or crisis exercise.",
       "name": "exercise",
-      "version": 16
+      "version": 17
     },
     {
       "description": "Reasons why an event has been extended. This taxonomy must be used on the extended event. The competitive analysis aspect is from Psychology of Intelligence Analysis by Richard J. Heuer, Jr. ref:http://www.foo.be/docs/intelligence/PsychofIntelNew.pdf",
@@ -411,6 +421,16 @@
     {
       "description": "List of known file types.",
       "name": "file-type",
+      "version": 1
+    },
+    {
+      "description": "Classify the scope and question of an individual FIMI judgment. A tag identifies what was assessed without asserting a finding, actor or level of confidence.",
+      "name": "fimi-evidence",
+      "version": 1
+    },
+    {
+      "description": "Optional EEAS Exposure Matrix assessment of one channel during a documented period. Record the state, basis, date and limitations in an Analyst Note. Leave unresolved channels untagged.",
+      "name": "fimi-exposure",
       "version": 1
     },
     {
@@ -481,7 +501,7 @@
     {
       "description": "High-level, human-readable classification of a hunt's approach, provenance and outcome, designed for cross-organisation search and dashboards at ISAC / sector level. Detailed structured data lives in the threat-hunt-context, threat-hunt-hypothesis, threat-hunt-query and threat-hunt-finding objects; lifecycle uses workflow:state. Vocabulary is compatible with the PEAK framework (Splunk / Cisco Talos) and TaHiTI (NVB / FI-ISAC). Pair with existing taxonomies rather than duplicating them: use tlp and PAP for sharing, admiralty-scale and estimative-language for confidence and source reliability, cti-evaluation for CTI quality, priority-level for triage, DML for detection abstraction level, kill-chain / unified-kill-chain for phase, and the mitre-attack-pattern galaxy for technique mapping.",
       "name": "hunt-ex",
-      "version": 4
+      "version": 5
     },
     {
       "description": "IAB Tech Lab Ad Product Taxonomy 2.0 converted from the official TSV. It establishes standardized nomenclature for describing the product or service advertised within a creative unit. Source taxonomy © IAB Tech Lab, licensed under Creative Commons Attribution 3.0.",
@@ -579,6 +599,11 @@
       "version": 1
     },
     {
+      "description": "Record the conclusion a cited investigation reached about one proposition under its own standard and scope. Keep source reliability, analyst confidence and procedural decisions separate.",
+      "name": "investigative-assessment",
+      "version": 1
+    },
+    {
       "description": "An IOC classification to facilitate automation of malicious and non malicious artifacts",
       "name": "ioc",
       "version": 2
@@ -621,7 +646,7 @@
     {
       "description": "Multiple Environment Threat Evaluation of Resources Space Threats and Operational Risk to Missions (meteorstorm) taxonomy for modeling space, cyber, and multi-domain threats and resilience across five layers: Primary Capability Environment (PCE), Segment (SEG), Service (SVC), Asset (AST), and Analytic (AN).",
       "name": "meteorstorm",
-      "version": 2
+      "version": 3
     },
     {
       "description": "classification for the identification of type of misinformation among websites. Source:False, Misleading, Clickbait-y, and/or Satirical News Sources by Melissa Zimdars 2019",
@@ -632,6 +657,11 @@
       "description": "MISP taxonomy to infer with MISP behavior or operation.",
       "name": "misp",
       "version": 14
+    },
+    {
+      "description": "Collection provenance for events created by MISP gathering modules, identifying the collector and upstream source. Apply as local event tags.",
+      "name": "misp-gathering",
+      "version": 2
     },
     {
       "description": "MISP workflow taxonomy to support result of workflow execution.",
@@ -764,6 +794,11 @@
       "version": 4
     },
     {
+      "description": "Origin and collection status of RIPE Atlas measurements created or imported from MISP.",
+      "name": "ripe-atlas",
+      "version": 2
+    },
+    {
       "description": "Reference Security Incident Classification Taxonomy",
       "name": "rsit",
       "version": 1003
@@ -781,7 +816,7 @@
     {
       "description": "Runtime or software packer used to combine compressed or encrypted data with the decompression or decryption code. This code can add additional obfuscations mechanisms including polymorphic-packer, virtualization or other obfuscation techniques. This taxonomy lists all the known or official packer used for legitimate use or for packing malicious binaries.",
       "name": "runtime-packer",
-      "version": 3
+      "version": 4
     },
     {
       "description": "Flags describing the sample",
@@ -799,8 +834,18 @@
       "version": 1
     },
     {
+      "description": "Records when the originator expects information to become less sensitive. The tag alone never authorizes wider sharing or changes existing handling instructions.",
+      "name": "sensitivity-reduction",
+      "version": 1
+    },
+    {
       "description": "Sentinel indicator threat types.",
       "name": "sentinel-threattype",
+      "version": 1
+    },
+    {
+      "description": "Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.",
+      "name": "sewf",
       "version": 1
     },
     {
@@ -921,9 +966,9 @@
     {
       "description": "Workflow support language is a common language to support intelligence analysts to perform their analysis on data and information.",
       "name": "workflow",
-      "version": 15
+      "version": 16
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20260828"
+  "version": "20261229"
 }

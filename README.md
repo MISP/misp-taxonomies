@@ -89,6 +89,10 @@ A list of standalone definitions for each type of bias. Aggregate terms that are
 [ai-computer-assisted](https://github.com/MISP/misp-taxonomies/tree/main/ai-computer-assisted) :
 Taxonomy describing the level of AI assistance and the level of review/update involved in the creation of an intelligence package or event. [Overview](https://www.misp-project.org/taxonomies.html#_ai_computer_assisted)
 
+### ai-provenance
+
+[ai-provenance](ai-provenance/) — Describe the role of generative AI in an individual artifact, the affected content and the evidence for that assessment.
+
 ### ai-safety-benchmark
 
 [ai-safety-benchmark](https://github.com/MISP/misp-taxonomies/tree/main/ai-safety-benchmark) :
@@ -399,6 +403,11 @@ This taxonomy aims to ballpark the expected amount of false positives. [Overview
 [file-type](https://github.com/MISP/misp-taxonomies/tree/main/file-type) :
 List of known file types. [Overview](https://www.misp-project.org/taxonomies.html#_file_type)
 
+### fimi-evidence
+
+[fimi-evidence](https://github.com/MISP/misp-taxonomies/tree/main/fimi-evidence) :
+Classify the scope and question of an individual FIMI judgment. A tag identifies what was assessed without asserting a finding, actor or level of confidence. [Overview](https://www.misp-project.org/taxonomies.html#_fimi_evidence)
+
 ### financial
 
 [financial](https://github.com/MISP/misp-taxonomies/tree/main/financial) :
@@ -534,6 +543,11 @@ The training setup further describes the training itself with the scoring, roles
 [interception-method](https://github.com/MISP/misp-taxonomies/tree/main/interception-method) :
 The interception method used to intercept traffic. [Overview](https://www.misp-project.org/taxonomies.html#_interception_method)
 
+### investigative-assessment
+
+[investigative-assessment](https://github.com/MISP/misp-taxonomies/tree/main/investigative-assessment) :
+Record the conclusion a cited investigation reached about one proposition under its own standard and scope. Keep source reliability, analyst confidence and procedural decisions separate. [Overview](https://www.misp-project.org/taxonomies.html#_investigative_assessment)
+
 ### ioc
 
 [ioc](https://github.com/MISP/misp-taxonomies/tree/main/ioc) :
@@ -588,6 +602,11 @@ classification for the identification of type of misinformation among websites. 
 
 [misp](https://github.com/MISP/misp-taxonomies/tree/main/misp) :
 MISP taxonomy to infer with MISP behavior or operation. [Overview](https://www.misp-project.org/taxonomies.html#_misp)
+
+### misp-gathering
+
+[misp-gathering](https://github.com/MISP/misp-taxonomies/tree/main/misp-gathering) :
+Collection provenance for events created by MISP gathering modules, identifying the collector and upstream source. Apply as local event tags. [Overview](https://www.misp-project.org/taxonomies.html#_misp_gathering)
 
 ### misp-workflow
 
@@ -709,6 +728,11 @@ The seven roles seen in most ransomware incidents. [Overview](https://www.misp-p
 [retention](https://github.com/MISP/misp-taxonomies/tree/main/retention) :
 Add a retention time to events to automatically remove the IDS-flag on ip-dst or ip-src attributes. We calculate the time elapsed based on the date of the event. Supported time units are: d(ays), w(eeks), m(onths), y(ears). The numerical_value is just for sorting in the web-interface and is not used for calculations. [Overview](https://www.misp-project.org/taxonomies.html#_retention)
 
+### ripe-atlas
+
+[ripe-atlas](https://github.com/MISP/misp-taxonomies/tree/main/ripe-atlas) :
+Origin and collection status of RIPE Atlas measurements created or imported from MISP. [Overview](https://www.misp-project.org/taxonomies.html#_ripe_atlas)
+
 ### rsit
 
 [rsit](https://github.com/MISP/misp-taxonomies/tree/main/rsit) :
@@ -739,10 +763,20 @@ Flags describing the sample for isotopic data (C14, O18) [Overview](https://www.
 [scrippsco2-sampling-stations](https://github.com/MISP/misp-taxonomies/tree/main/scrippsco2-sampling-stations) :
 Sampling stations of the Scripps CO2 Program [Overview](https://www.misp-project.org/taxonomies.html#_scrippsco2_sampling_stations)
 
+### sensitivity-reduction
+
+[sensitivity-reduction](https://github.com/MISP/misp-taxonomies/tree/main/sensitivity-reduction) :
+Records when the originator expects information to become less sensitive. The tag alone never authorizes wider sharing or changes existing handling instructions. [Overview](https://www.misp-project.org/taxonomies.html#_sensitivity_reduction)
+
 ### sentinel-threattype
 
 [sentinel-threattype](https://github.com/MISP/misp-taxonomies/tree/main/sentinel-threattype) :
 Sentinel indicator threat types. [Overview](https://www.misp-project.org/taxonomies.html#_sentinel_threattype)
+
+### sewf
+
+[sewf](./sewf) :
+Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.
 
 ### smart-airports-threats
 
