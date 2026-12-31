@@ -1,7 +1,7 @@
 {
   "namespace": "cccs",
   "description": "CCCS Custom Taxonomy",
-  "version": 12,
+  "version": 13,
   "predicates": [
     {
       "value": "analytics",
@@ -356,7 +356,7 @@
         },
         {
           "value": "c&c",
-          "expanded": "Command and control (EX: Pannel).",
+          "expanded": "Command and control (EX: Panel).",
           "colour": "#a6d31d",
           "uuid": "8692740b-2f47-4361-b35d-17a7fa8d7d2a"
         },
@@ -476,7 +476,7 @@
         },
         {
           "value": "xss",
-          "expanded": "Cross site scription",
+          "expanded": "Cross site scripting",
           "colour": "#a6d31d",
           "uuid": "e1860edc-2f3c-48f4-a751-8dbac2a1fa21"
         }
@@ -575,7 +575,7 @@
         {
           "colour": "#8e15c1",
           "value": "cross-platform",
-          "expanded": "Run on mutiple operating system",
+          "expanded": "Run on multiple operating systems",
           "uuid": "a3c7e522-cbce-4e92-a34b-d5e82d2a1096"
         },
         {
@@ -1019,7 +1019,7 @@
         },
         {
           "value": "non-government",
-          "expanded": "Non Governement",
+          "expanded": "Non Government",
           "colour": "#20d6cb",
           "uuid": "703dfe81-35bb-48c9-9bcf-6b77d557146c"
         },

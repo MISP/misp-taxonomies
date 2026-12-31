@@ -1,7 +1,7 @@
 {
   "namespace": "eu-nis-sector-and-subsectors",
   "description": "Sectors, subsectors, and digital services as identified by the NIS Directive",
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "eu-nis-oes",
@@ -40,7 +40,7 @@
     },
     {
       "value": "eu-nis-oes-diginfra",
-      "expanded": "Operators of Essential Services - Digital Intrastructure Sector",
+      "expanded": "Operators of Essential Services - Digital Infrastructure Sector",
       "uuid": "9b4f8c76-c66d-5e86-ab9d-e1c14fea8db4"
     },
     {

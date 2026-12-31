@@ -4,7 +4,7 @@
   "refs": [
     "https://academic.oup.com/cybersecurity/article/4/1/tyy006/5133288?login=false"
   ],
-  "version": 1,
+  "version": 2,
   "namespace": "organizational-cyber-harm",
   "predicates": [
     {
@@ -159,7 +159,7 @@
         },
         {
           "value": "theft-of-finances",
-          "expanded": "threft of finances",
+          "expanded": "theft of finances",
           "uuid": "028fb0b3-eb66-5183-bd23-1d70cce380bd"
         },
         {

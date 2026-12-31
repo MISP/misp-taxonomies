@@ -1,7 +1,7 @@
 {
   "namespace": "anti-piracy",
   "description": "Taxonomy for anti-piracy",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "type",
@@ -165,7 +165,7 @@
         },
         {
           "value": "referral",
-          "expanded": "Refferal",
+          "expanded": "Referral",
           "uuid": "469b3b95-9120-5f9a-8bfd-a672246d0bfe"
         },
         {

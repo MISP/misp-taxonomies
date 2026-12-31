@@ -4,7 +4,7 @@
   "refs": [
     "https://www.dragon1.com/downloads/government-enterprise-architecture-for-new-zealand-v3.1.pdf"
   ],
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "cases-compliance",
@@ -486,7 +486,7 @@
         },
         {
           "value": "sporting-event",
-          "expanded": "Spporting Event",
+          "expanded": "Sporting Event",
           "description": "Detailed information related to sporting events, an activity involving physical exertion and skill that is governed by a set of rules or customs and often undertaken competitively, often sports.",
           "uuid": "8d412541-b9b6-5374-af94-b75ea0d16461"
         },
@@ -1050,7 +1050,7 @@
         },
         {
           "value": "financial-service",
-          "expanded": "Finalcial Service",
+          "expanded": "Financial Service",
           "description": "Detailed information related to services rendered in financial and monetary affairs.",
           "uuid": "0c92d410-5397-5464-8ff7-0abf006f2ee3"
         },

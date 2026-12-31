@@ -4,7 +4,7 @@
   "refs": [
     "https://www.dragon1.com/downloads/government-enterprise-architecture-for-new-zealand-v3.1.pdf"
   ],
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "plans-budget",
@@ -104,7 +104,7 @@
     },
     {
       "value": "contracts-jurisdiction",
-      "expanded": "Contracts Jurisdicrion",
+      "expanded": "Contracts Jurisdiction",
       "description": "nformation about political and geographical areas in which an organisation operates.",
       "uuid": "94256fdf-6278-5c74-9a49-1abb27378dfa"
     },

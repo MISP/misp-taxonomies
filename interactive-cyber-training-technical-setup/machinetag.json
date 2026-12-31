@@ -1,7 +1,7 @@
 {
   "namespace": "interactive-cyber-training-technical-setup",
   "description": "The technical setup consists of environment structure, deployment, and orchestration.",
-  "version": 1,
+  "version": 2,
   "refs": [
     "https://arxiv.org/abs/2101.05538"
   ],
@@ -56,19 +56,19 @@
         },
         {
           "value": "simulated-network-infrastructure",
-          "expanded": "Network Infrastruture - Simulated",
+          "expanded": "Network Infrastructure - Simulated",
           "description": "Dependent of the realization type, a network-based environment consists of servers and clients, which are connected to each other in a local area network (LAN) or wide area network (WAN). A simulation copies the network components from the real world into a virtual environment. It provides an idea about how something works. It simulates the basic behavior but does not necessarily abide to all the rules of the real systems.",
           "uuid": "99f3f11c-ad9a-5859-8f47-21b7ae329603"
         },
         {
           "value": "emulated-network-infrastructure",
-          "expanded": "Network Infrastruture - Emulated",
+          "expanded": "Network Infrastructure - Emulated",
           "description": "Dependent of the realization type, a network-based environment consists of servers and clients, which are connected to each other in a local area network (LAN) or wide area network (WAN). An emulator duplicates things exactly as they exist in real life. The emulation is effectively a complete imitation of the real thing. It operates in a virtual environment instead of the real world.",
           "uuid": "bc7d49bd-b047-5bad-aea0-7057170257e1"
         },
         {
           "value": "real-network-infrastructure",
-          "expanded": "Network Infrastruture - Real",
+          "expanded": "Network Infrastructure - Real",
           "description": "Dependent of the realization type, a network-based environment consists of servers and clients, which are connected to each other in a local area network (LAN) or wide area network (WAN). In a real network infrastructure, physical components are used to connect the systems and to setup a scenario.",
           "uuid": "603a0731-4b3d-5e11-a0a2-a1ac3b176110"
         }
