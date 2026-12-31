@@ -1,7 +1,7 @@
 {
   "namespace": "iep2-policy",
   "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) v2.0 Policy",
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "id",
@@ -163,7 +163,7 @@
       "entry": [
         {
           "value": "none",
-          "expanded": "Recipients MUST contact the Providers before acting upon the information received.",
+          "expanded": "Recipients SHOULD NOT act upon the information received.",
           "uuid": "d07d8c08-fadb-5996-a393-c6084ec4838c"
         },
         {

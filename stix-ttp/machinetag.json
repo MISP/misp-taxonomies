@@ -1,7 +1,7 @@
 {
   "namespace": "stix-ttp",
   "expanded": "STIX TTP",
-  "version": 1,
+  "version": 2,
   "description": "TTPs are representations of the behavior or modus operandi of cyber adversaries.",
   "refs": [
     "http://stixproject.github.io/documentation/idioms/industry-sector/"
@@ -44,7 +44,7 @@
         },
         {
           "value": "government-international-organizations-sector",
-          "expanded": "Goverment & International Organizations",
+          "expanded": "Government & International Organizations",
           "uuid": "bc9035df-050f-564f-b0a5-92385d74c5df"
         },
         {

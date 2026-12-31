@@ -1,7 +1,7 @@
 {
   "namespace": "admiralty-scale",
   "description": "The Admiralty Scale or Ranking (also called the NATO System) is used to rank the reliability of a source and the credibility of an information. Reference based on FM 2-22.3 (FM 34-52) HUMAN INTELLIGENCE COLLECTOR OPERATIONS and NATO documents.",
-  "version": 5,
+  "version": 6,
   "predicates": [
     {
       "value": "source-reliability",
@@ -64,7 +64,7 @@
         },
         {
           "value": "g",
-          "expanded": "Deliberatly deceptive",
+          "expanded": "Deliberately deceptive",
           "numerical_value": 0,
           "uuid": "47487617-8fe2-518a-9472-178e88a45e6f"
         }

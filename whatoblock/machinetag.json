@@ -1,0 +1,193 @@
+{
+  "namespace": "whatoblock",
+  "description": "Verdicts and reasons of the whatoblock IP Intelligence API for IP addresses.",
+  "version": 1,
+  "expanded": "whatoblock IP Intelligence",
+  "uuid": "7abea7cb-6502-4716-841a-046ff7d8992d",
+  "refs": [
+    "https://whatoblock.com/documentation/ip-lookup-api"
+  ],
+  "predicates": [
+    {
+      "value": "verdict",
+      "expanded": "Verdict",
+      "description": "The verdict of the latest lookup. An address carries one at a time.",
+      "exclusive": true,
+      "uuid": "8395c7df-8d30-4331-975c-17b88b0c212d"
+    },
+    {
+      "value": "reason",
+      "expanded": "Reason",
+      "description": "Why the address got its verdict.",
+      "uuid": "7652d62e-9136-461d-97fb-4125b7621ccd"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "verdict",
+      "entry": [
+        {
+          "value": "malicious",
+          "expanded": "Malicious",
+          "description": "In the lookup window the address acted as a C2 server, downloaded malware from a C2 server while scanning, scanned broadly, took part in a layer 7 DDoS or sent a payload that marks it malicious. Block or alert.",
+          "uuid": "07ff69d5-9e9b-46e2-89bb-df01223093c4"
+        },
+        {
+          "value": "suspicious",
+          "expanded": "Suspicious",
+          "description": "Recorded, but nothing that makes it malicious holds now: scanning, proxies, Tor exits, UDP only traffic, or an address that was malicious earlier. Context, or a lower priority indicator while its valid_until lies ahead.",
+          "uuid": "4c99fbc7-2f14-4a19-983a-77f08552e9a1"
+        },
+        {
+          "value": "known_service",
+          "expanded": "Known service",
+          "description": "A verified research scanner or crawler, a CDN or shared front end, or an allowlisted service such as a public resolver. Likely a false positive, never an indicator.",
+          "uuid": "4bfadd25-a35c-46be-ab0b-945db0f2e5aa"
+        },
+        {
+          "value": "not_seen",
+          "expanded": "Not seen",
+          "description": "Not recorded in the lookup window. That is no proof that the address is clean.",
+          "uuid": "3f90786f-1f24-47f0-aea0-ecc852de4351"
+        }
+      ]
+    },
+    {
+      "predicate": "reason",
+      "entry": [
+        {
+          "value": "malicious_earlier",
+          "expanded": "Malicious earlier",
+          "description": "It was malicious, but its recent evidence no longer makes it so.",
+          "uuid": "3457e52d-02be-43ec-97f6-ad555e9ad125"
+        },
+        {
+          "value": "shared_egress",
+          "expanded": "Shared egress",
+          "description": "A network many organizations share, so at most suspicious unless a C2 server.",
+          "uuid": "4837c374-bc94-4a13-83a9-2fe04d47a202"
+        },
+        {
+          "value": "c2_server",
+          "expanded": "C2 server",
+          "description": "Malware fetched files from it or reported to it.",
+          "uuid": "8b4b579f-b4a8-4095-b783-88db1dd6cb46"
+        },
+        {
+          "value": "c2_download",
+          "expanded": "C2 download",
+          "description": "Downloaded malware from a C2 server and reached whatoblock sensors over TCP.",
+          "uuid": "0ee859d8-88c3-4098-838f-21be757d04d5"
+        },
+        {
+          "value": "malicious_behaviour",
+          "expanded": "Malicious behaviour",
+          "description": "Sent a payload that marks an address malicious and reached whatoblock sensors over TCP.",
+          "uuid": "538d29bf-8394-4f48-8063-2dac52782dcd"
+        },
+        {
+          "value": "scanning_broad",
+          "expanded": "Broad scanning",
+          "description": "Many TCP events on several services of whatoblock sensors, over several active hours.",
+          "uuid": "d678510f-abaa-4ea6-b883-d4320363ee77"
+        },
+        {
+          "value": "ddos_l7",
+          "expanded": "Layer 7 DDoS",
+          "description": "Took part in a layer 7 DDoS.",
+          "uuid": "5a2c34a9-555b-42e7-a753-6690076ba355"
+        },
+        {
+          "value": "exploit_attempt",
+          "expanded": "Exploit attempt",
+          "description": "Its traffic matched an exploit for a known CVE.",
+          "uuid": "97e28728-78d9-4a20-81cf-bdf73d735155"
+        },
+        {
+          "value": "scanning",
+          "expanded": "Scanning",
+          "description": "Reached whatoblock sensors over TCP.",
+          "uuid": "9d601471-8db4-4703-bfd1-67f46dcaccfd"
+        },
+        {
+          "value": "oast_callback",
+          "expanded": "Out of band callback",
+          "description": "Its traffic carried out of band test callbacks.",
+          "uuid": "ec6f8aca-dfbe-44bb-9e3b-6595f9877150"
+        },
+        {
+          "value": "residential_proxy",
+          "expanded": "Residential proxy",
+          "description": "Seen working as a residential proxy.",
+          "uuid": "b4197ed4-a20f-4784-97ab-63527fb083a3"
+        },
+        {
+          "value": "open_proxy",
+          "expanded": "Open proxy",
+          "description": "Seen working as an open proxy.",
+          "uuid": "8d1c30da-66c9-4f86-93d4-fbffd86f3ca9"
+        },
+        {
+          "value": "datacenter_proxy",
+          "expanded": "Datacenter proxy",
+          "description": "Seen working as a datacenter proxy.",
+          "uuid": "96475a95-a33c-44fb-b59e-983134f2b7e5"
+        },
+        {
+          "value": "tor_exit",
+          "expanded": "Tor exit",
+          "description": "Seen working as a Tor exit, so at most suspicious unless a C2 server.",
+          "uuid": "9a2f2efb-6fa6-459a-ae4a-b02359f8d787"
+        },
+        {
+          "value": "scanning_udp",
+          "expanded": "UDP scanning",
+          "description": "Reached whatoblock sensors over UDP.",
+          "uuid": "4020742d-d16b-4df6-981c-85d0d22578f0"
+        },
+        {
+          "value": "spoofable_only",
+          "expanded": "Spoofable only",
+          "description": "Every sighting was UDP, whose source can be forged.",
+          "uuid": "b18412ee-3e97-4953-826b-ca322d168f3f"
+        },
+        {
+          "value": "known_scanner",
+          "expanded": "Known scanner",
+          "description": "A verified research scanner.",
+          "uuid": "8e10a13d-199f-4b5d-99ac-a090c2051f53"
+        },
+        {
+          "value": "ai_crawler",
+          "expanded": "AI crawler",
+          "description": "A verified AI crawler or assistant.",
+          "uuid": "03e699f7-6f6b-4a35-ad4e-3ec29c13adcf"
+        },
+        {
+          "value": "web_crawler",
+          "expanded": "Web crawler",
+          "description": "A verified search crawler.",
+          "uuid": "65625a64-62d9-48f6-9edd-1268c267d059"
+        },
+        {
+          "value": "shared_front_end",
+          "expanded": "Shared front end",
+          "description": "A CDN or shared front end.",
+          "uuid": "0241526e-a378-4f59-b426-b31778cd7e48"
+        },
+        {
+          "value": "allowlisted",
+          "expanded": "Allowlisted",
+          "description": "An allowlisted service, such as a public resolver.",
+          "uuid": "47cedadc-1c36-471f-8d7f-5cf34ec7665d"
+        },
+        {
+          "value": "not_globally_routable",
+          "expanded": "Not globally routable",
+          "description": "A private, reserved or documentation address.",
+          "uuid": "4b2bbcb2-6abf-48f4-bfd2-68ec2e4e018d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "namespace": "ifx-vetting",
   "description": "The IFX taxonomy is used to categorise information (MISP events and attributes) to aid in the intelligence vetting process",
-  "version": 3,
+  "version": 4,
   "predicates": [
     {
       "value": "vetted",
@@ -27,7 +27,7 @@
         },
         {
           "value": "legit",
-          "expanded": "The attribute/event describes something legitly used, that does not show signes of compromise or misuse.",
+          "expanded": "The attribute/event describes something legitly used, that does not show signs of compromise or misuse.",
           "uuid": "55fc8e91-0f0a-53d3-bb92-f11f8ce710f9"
         },
         {

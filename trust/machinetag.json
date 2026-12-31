@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "description": "The Indicator of Trust provides insight about data on what can be trusted and known as a good actor. Similar to a whitelist but on steroids, reusing features one would use with Indicators of Compromise, but to filter out what is known to be good.",
   "expanded": "Indicators of Trust",
   "namespace": "trust",
@@ -12,7 +12,7 @@
     },
     {
       "value": "frequency",
-      "expanded": "Recency/count of occurence at which the indicator occurs in data.",
+      "expanded": "Recency/count of occurrence at which the indicator occurs in data.",
       "uuid": "d172643e-cc8d-5b83-b34c-8ba8b3de26d0"
     },
     {

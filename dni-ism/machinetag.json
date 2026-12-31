@@ -1,7 +1,7 @@
 {
   "namespace": "dni-ism",
   "description": "A subset of Information Security Marking Metadata ISM as required by Executive Order (EO) 13526. As described by DNI.gov as Data Encoding Specifications for Information Security Marking Metadata in Controlled Vocabulary Enumeration Values for ISM",
-  "version": 3,
+  "version": 4,
   "predicates": [
     {
       "value": "classification:all",
@@ -254,7 +254,7 @@
           "uuid": "145b3a28-3528-52ed-9504-488534bc35d1"
         },
         {
-          "expanded": "Controled Nuclear Weapon Design Information Warning statement",
+          "expanded": "Critical Nuclear Weapon Design Information Warning statement",
           "value": "CNWDI",
           "uuid": "e6db7e5f-8ace-527d-99e3-ee997bebcdc1"
         },
