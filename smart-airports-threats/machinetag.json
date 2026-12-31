@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "description": "Threat taxonomy in the scope of securing smart airports by ENISA. https://www.enisa.europa.eu/publications/securing-smart-airports",
   "namespace": "smart-airports-threats",
   "predicates": [
@@ -120,7 +120,7 @@
         },
         {
           "value": "extreme-weather",
-          "expanded": "Extreme weather (e.g. flood, heavy snow, blizzard, high temperatures, fog, sandtorm)",
+          "expanded": "Extreme weather (e.g. flood, heavy snow, blizzard, high temperatures, fog, sandstorm)",
           "uuid": "e7299eed-04fe-571f-86c3-0ce69abb7f7c"
         },
         {

@@ -109,7 +109,7 @@
     {
       "entry": [
         {
-          "description": "An attempt to compromise a system or to disrupt any service by exploiting vunerabilities with a standardised identifier such as CVE name (e.g. buffer overflow, backdoor, cross site scripting, etc.)",
+          "description": "An attempt to compromise a system or to disrupt any service by exploiting vulnerabilities with a standardised identifier such as CVE name (e.g. buffer overflow, backdoor, cross site scripting, etc.)",
           "expanded": "Exploiting of known Vulnerabilities",
           "value": "ids-alert",
           "uuid": "6f0051c9-12a5-534c-95b6-309164667b2b"
@@ -356,7 +356,7 @@
       "uuid": "cd3109a6-d7c3-5770-bd89-6debc34b8d62"
     }
   ],
-  "version": 2,
+  "version": 3,
   "description": "Incident Classification by the ecsirt.net version mkVI of 31 March 2015 enriched with IntelMQ taxonomy-type mapping.",
   "namespace": "ecsirt",
   "uuid": "17586a09-cb6f-595a-9982-57eadeb8e8bf"

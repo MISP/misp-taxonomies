@@ -6,7 +6,7 @@
     {
       "description": "CERT-XLM Security Incident Classification.",
       "name": "CERT-XLM",
-      "version": 2
+      "version": 3
     },
     {
       "description": "DFRLab Dichotomies of Disinformation.",
@@ -21,7 +21,7 @@
     {
       "description": "Gray Zone of Active defense includes all elements which lay between reactive defense elements and offensive operations. It does fill the gray spot between them. Taxo may be used for active defense planning or modeling.",
       "name": "GrayZone",
-      "version": 4
+      "version": 5
     },
     {
       "description": "The Permissible Actions Protocol - or short: PAP - was designed to indicate how the received information can be used.",
@@ -126,7 +126,7 @@
     {
       "description": "A taxonomy describing security threats or incidents against the aviation sector.",
       "name": "aviation",
-      "version": 1
+      "version": 2
     },
     {
       "description": "AVIDML import of the AVID effect taxonomy. The domains, categories, and subcategories in this view provide a risk surface for the AI artifact being evaluated, whether it is a dataset, model, or whole system.",
@@ -221,7 +221,7 @@
     {
       "description": "Crowdsec IP address classifications and behaviors taxonomy.",
       "name": "crowdsec",
-      "version": 1
+      "version": 2
     },
     {
       "description": "Crypto Market: A categorisation model for cryptocurrency transactions and risk flags. Taxonomy updated by MISP Project and extended by the JRC (Joint Research Centre) of the European Commission, and subsequently re-extended by the Cátedra Ada Byron UAH-INCIBE.",
@@ -251,7 +251,7 @@
     {
       "description": "Cyber Threat Intelligence cycle to control workflow state of your process.",
       "name": "cti",
-      "version": 1
+      "version": 2
     },
     {
       "description": "Evaluation taxonomy for cyber threat intelligence (CTI) quality and conversion quality in workflows such as MISP/STIX exchange and CTI Transmute, covering relevance, accuracy, timeliness, clarity, specificity, format validity, conversion fidelity, and usefulness.",
@@ -281,7 +281,7 @@
     {
       "description": "Criminal motivation and content detection the dark web: A categorisation model for law enforcement. ref: Janis Dalins, Campbell Wilson, Mark Carman. Taxonomy updated by MISP Project and extended by the JRC (Joint Research Centre) of the European Commission, and subsequently re-extended by the Cátedra Ada Byron UAH-INCIBE.",
       "name": "dark-web",
-      "version": 12
+      "version": 13
     },
     {
       "description": "Data classification for data potentially at risk of exfiltration based on table 2.1 of Solving Cyber Risk book.",
@@ -311,7 +311,7 @@
     {
       "description": "Deception is an important component of information operations, valuable for both offense and defense. ",
       "name": "deception",
-      "version": 1
+      "version": 2
     },
     {
       "description": "DECTRAX Cyber Deception and Active Defense Taxonomy for categorizing decoy telemetry, canary assets, and automated threat interdiction.",
@@ -376,7 +376,7 @@
     {
       "description": "Incident Classification by the ecsirt.net version mkVI of 31 March 2015 enriched with IntelMQ taxonomy-type mapping.",
       "name": "ecsirt",
-      "version": 2
+      "version": 3
     },
     {
       "description": "The present threat taxonomy is an initial version that has been developed on the basis of available ENISA material. This material has been used as an ENISA-internal structuring aid for information collection and threat consolidation purposes. It emerged in the time period 2012-2015.",
@@ -441,7 +441,7 @@
     {
       "description": "Reasons why an event has been extended. This taxonomy must be used on the extended event. The competitive analysis aspect is from Psychology of Intelligence Analysis by Richard J. Heuer, Jr. ref:http://www.foo.be/docs/intelligence/PsychofIntelNew.pdf",
       "name": "extended-event",
-      "version": 2
+      "version": 3
     },
     {
       "description": "The purpose of this taxonomy is to jointly tabulate both the of these failure modes in a single place. Intentional failures wherein the failure is caused by an active adversary attempting to subvert the system to attain her goals – either to misclassify the result, infer private training data, or to steal the underlying algorithm. Unintentional failures wherein the failure is because an ML system produces a formally correct but completely unsafe outcome.",
@@ -561,7 +561,7 @@
     {
       "description": "FIRST.ORG CTI SIG - MISP Proposal for ICS/OT Threat Attribution (IOC) Project",
       "name": "ics",
-      "version": 1
+      "version": 2
     },
     {
       "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) framework",
@@ -626,7 +626,7 @@
     {
       "description": "The training setup further describes the training itself with the scoring, roles, the training mode as well as the customization level.",
       "name": "interactive-cyber-training-training-setup",
-      "version": 1
+      "version": 2
     },
     {
       "description": "The interception method used to intercept traffic.",
@@ -691,7 +691,7 @@
     {
       "description": "MISP taxonomy to infer with MISP behavior or operation.",
       "name": "misp",
-      "version": 14
+      "version": 15
     },
     {
       "description": "Collection provenance for events created by MISP gathering modules, identifying the collector and upstream source. Apply as local event tags.",
@@ -791,7 +791,7 @@
     {
       "description": "Taxonomy to classify phishing attacks including techniques, collection mechanisms and analysis status.",
       "name": "phishing",
-      "version": 5
+      "version": 6
     },
     {
       "description": "Non-exhaustive taxonomy of natural poison",
@@ -801,7 +801,7 @@
     {
       "description": "A political spectrum is a system to characterize and classify different political positions in relation to one another.",
       "name": "political-spectrum",
-      "version": 1
+      "version": 2
     },
     {
       "description": "After an incident is scored, it is assigned a priority level. The six levels listed below are aligned with NCCIC, DHS, and the CISS to help provide a common lexicon when discussing incidents. This priority assignment drives NCCIC urgency, pre-approved incident response offerings, reporting requirements, and recommendations for leadership escalation. Generally, incident priority distribution should follow a similar pattern to the graph below. Based on https://www.cisa.gov/news-events/news/cisa-national-cyber-incident-scoring-system-nciss.",
@@ -891,7 +891,7 @@
     {
       "description": "Threat taxonomy in the scope of securing smart airports by ENISA. https://www.enisa.europa.eu/publications/securing-smart-airports",
       "name": "smart-airports-threats",
-      "version": 2
+      "version": 3
     },
     {
       "description": "Attack vectors used in social engineering as described in 'A Taxonomy of Social Engineering Defense Mechanisms' by Dalal Alharthi and others.",
@@ -1016,9 +1016,9 @@
     {
       "description": "Workflow support language is a common language to support intelligence analysts to perform their analysis on data and information.",
       "name": "workflow",
-      "version": 16
+      "version": 17
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261231"
+  "version": "20270101"
 }

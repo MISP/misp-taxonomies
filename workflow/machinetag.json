@@ -2,7 +2,7 @@
   "namespace": "workflow",
   "expanded": "workflow to support analysis",
   "description": "Workflow support language is a common language to support intelligence analysts to perform their analysis on data and information.",
-  "version": 16,
+  "version": 17,
   "predicates": [
     {
       "value": "todo",
@@ -56,7 +56,7 @@
         },
         {
           "value": "review-for-false-positive",
-          "expanded": "Review the the information tagged to limit the number of false-positives and potentially remove any IDS/automation flag to avoid automation of the false-positives",
+          "expanded": "Review the information tagged to limit the number of false-positives and potentially remove any IDS/automation flag to avoid automation of the false-positives",
           "uuid": "e897fc0d-1bdf-5057-9210-a9c415e3ed21"
         },
         {

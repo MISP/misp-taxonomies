@@ -288,7 +288,7 @@
       "uuid": "1136f5cb-b2c5-5c86-9177-3d3c826a2369"
     },
     {
-      "description": "Tool associated with the information taggged",
+      "description": "Tool associated with the information tagged",
       "expanded": "Tool",
       "value": "tool",
       "uuid": "8859c61b-9f8d-5f78-b15b-ea6808efcd69"
@@ -310,7 +310,7 @@
       "uuid": "eb4d3dbe-2b50-5439-bcfd-3ccce1e04f56"
     }
   ],
-  "version": 14,
+  "version": 15,
   "description": "MISP taxonomy to infer with MISP behavior or operation.",
   "expanded": "MISP",
   "namespace": "misp",

@@ -39,7 +39,7 @@
       "uuid": "98db5265-d825-5277-91c0-1cd52ab9bc80"
     }
   ],
-  "version": 1,
+  "version": 2,
   "description": "A taxonomy describing security threats or incidents against the aviation sector.",
   "namespace": "aviation",
   "values": [
@@ -120,7 +120,7 @@
         {
           "value": "AIS",
           "expanded": "AIS - Aeronautical Information Service",
-          "description": "Aeronatutical Infromation Service whose objective is to ensure the flow of aeronautical information and data necessary for the safety, regularity and efficiency of international air navigation",
+          "description": "Aeronautical Information Service whose objective is to ensure the flow of aeronautical information and data necessary for the safety, regularity and efficiency of international air navigation",
           "uuid": "1204f193-b0ca-5be9-a5f9-26ee82f5a79c"
         },
         {
@@ -162,7 +162,7 @@
         {
           "value": "airline-management-systems",
           "expanded": "Airline Management Systems",
-          "description": "Airline Management Systems that manage airline intenal operations",
+          "description": "Airline Management Systems that manage airline internal operations",
           "uuid": "38d6b9d7-73c6-50e2-9b0a-be57cd3201e2"
         },
         {

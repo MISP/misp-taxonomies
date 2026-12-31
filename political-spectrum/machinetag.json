@@ -1,7 +1,7 @@
 {
   "namespace": "political-spectrum",
   "description": "A political spectrum is a system to characterize and classify different political positions in relation to one another.",
-  "version": 1,
+  "version": 2,
   "expanded": "Political Spectrum",
   "predicates": [
     {
@@ -154,7 +154,7 @@
         {
           "value": "centre-left",
           "expanded": "Centre-left",
-          "description": "Also refered as moderate-left politics. Believes in working within the established systems to improve social justice. Promotes a degree of social equality that it believes is achievable through promoting equal opportunity. Emphasizes that the achievement of equality requires personal responsibility in areas in control by the individual person through their abilities and talents as well as social responsibility in areas outside control by the person in their abilities or talents.",
+          "description": "Also referred as moderate-left politics. Believes in working within the established systems to improve social justice. Promotes a degree of social equality that it believes is achievable through promoting equal opportunity. Emphasizes that the achievement of equality requires personal responsibility in areas in control by the individual person through their abilities and talents as well as social responsibility in areas outside control by the person in their abilities or talents.",
           "uuid": "82171d45-5170-5814-85bc-5dfaff14ce60"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "namespace": "crowdsec",
   "description": "Crowdsec IP address classifications and behaviors taxonomy.",
   "predicates": [
@@ -131,7 +131,7 @@
         {
           "value": "vm-management-bruteforce",
           "expanded": "VM Management Bruteforce",
-          "description": "IP has been reported for performing brute force on virtual environement management applications.",
+          "description": "IP has been reported for performing brute force on virtual environment management applications.",
           "uuid": "36dcf9cc-2b03-5655-adeb-535b7244407a"
         },
         {
