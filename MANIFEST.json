@@ -64,6 +64,11 @@
       "version": 6
     },
     {
+      "description": "Tags for events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation (draft v0.7). The attestation records observations from tests of an agent tool, MCP server or plugin. The consumer recomputes the result for the whole run and derives an evidence tier for each observation row.",
+      "name": "adversarial-execution-evidence",
+      "version": 1
+    },
+    {
       "description": "An overview and description of the adversary infrastructure",
       "name": "adversary",
       "version": 6

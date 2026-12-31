@@ -69,6 +69,11 @@ Action taken in the case of a security incident (CSIRT perspective). [Overview](
 [admiralty-scale](https://github.com/MISP/misp-taxonomies/tree/main/admiralty-scale) :
 The Admiralty Scale or Ranking (also called the NATO System) is used to rank the reliability of a source and the credibility of an information. Reference based on FM 2-22.3 (FM 34-52) HUMAN INTELLIGENCE COLLECTOR OPERATIONS and NATO documents. [Overview](https://www.misp-project.org/taxonomies.html#_admiralty_scale)
 
+### adversarial-execution-evidence
+
+[adversarial-execution-evidence](https://github.com/MISP/misp-taxonomies/tree/main/adversarial-execution-evidence) :
+Tags for events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation (draft v0.7). The attestation records observations from tests of an agent tool, MCP server or plugin. The consumer recomputes the result for the whole run and derives an evidence tier for each observation row. [Overview](https://www.misp-project.org/taxonomies.html#_adversarial_execution_evidence)
+
 ### adversary
 
 [adversary](https://github.com/MISP/misp-taxonomies/tree/main/adversary) :
