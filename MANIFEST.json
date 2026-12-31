@@ -816,7 +816,7 @@
     {
       "description": "Runtime or software packer used to combine compressed or encrypted data with the decompression or decryption code. This code can add additional obfuscations mechanisms including polymorphic-packer, virtualization or other obfuscation techniques. This taxonomy lists all the known or official packer used for legitimate use or for packing malicious binaries.",
       "name": "runtime-packer",
-      "version": 3
+      "version": 4
     },
     {
       "description": "Flags describing the sample",
@@ -841,6 +841,11 @@
     {
       "description": "Sentinel indicator threat types.",
       "name": "sentinel-threattype",
+      "version": 1
+    },
+    {
+      "description": "Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.",
+      "name": "sewf",
       "version": 1
     },
     {
@@ -965,5 +970,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261225"
+  "version": "20261231"
 }

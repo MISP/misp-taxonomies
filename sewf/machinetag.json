@@ -1,0 +1,604 @@
+{
+  "namespace": "sewf",
+  "expanded": "Synthetic Exercise World Format",
+  "description": "Classify MISP exercise events by Synthetic Exercise World Format scenario, extensions, depth of use, decision level and sharing restrictions.",
+  "version": 1,
+  "uuid": "3c82d0cb-2071-410f-9bb4-1b37b1e3949e",
+  "refs": [
+    "https://github.com/MISP/Synthetic-Exercise-World-Format",
+    "https://github.com/MISP/Synthetic-Exercise-World-Format/tree/main/misp-exercise"
+  ],
+  "predicates": [
+    {
+      "value": "scope",
+      "expanded": "Exercise boundary",
+      "description": "Keep this global event tag throughout the event lifetime.",
+      "uuid": "f9d70d14-8c65-4125-9915-7782e69498c7",
+      "exclusive": true
+    },
+    {
+      "value": "scenario",
+      "expanded": "Scenario",
+      "description": "Select the applicable published exercises, scenario ideas or locally designed cases.",
+      "uuid": "8df7695c-53cf-4523-80bd-726b0a487f58"
+    },
+    {
+      "value": "setting",
+      "expanded": "Setting",
+      "description": "Select all settings represented in the event.",
+      "uuid": "13e782d3-35e2-4f6f-bc85-3004ac2214cd"
+    },
+    {
+      "value": "extension",
+      "expanded": "World extension",
+      "description": "Select each source collection used by the event. Values match upstream directory names.",
+      "uuid": "1bab13ed-886d-4ecd-b379-f3b0e5edfa4a"
+    },
+    {
+      "value": "depth",
+      "expanded": "Depth of world use",
+      "description": "Select the deepest use of the world model in this event.",
+      "uuid": "3512712d-b698-45e3-9819-98ca250f7c57",
+      "exclusive": true
+    },
+    {
+      "value": "level",
+      "expanded": "Highest decision level",
+      "description": "Select the highest decision required of participants by this event.",
+      "uuid": "45f7c517-de54-488f-8547-7d84b787d304",
+      "exclusive": true
+    },
+    {
+      "value": "mode",
+      "expanded": "Exercise format",
+      "description": "Select all ways participants use this event.",
+      "uuid": "d7425a8d-0c0d-41c8-ae41-b0e8b9f7dbbd"
+    },
+    {
+      "value": "role",
+      "expanded": "Event role",
+      "description": "Select the functions this event serves in the exercise.",
+      "uuid": "11bec4c3-8fc4-42f4-be62-0307cd284fec"
+    },
+    {
+      "value": "handover",
+      "expanded": "Exercise handover",
+      "description": "Select one state. Treat missing or conflicting states as a hold.",
+      "uuid": "c23344e0-807b-4199-979b-68578b7cf638",
+      "exclusive": true
+    }
+  ],
+  "values": [
+    {
+      "predicate": "scope",
+      "entry": [
+        {
+          "value": "exercise-only",
+          "expanded": "Exercise only",
+          "description": "Exclude this event from all non-exercise sync and export paths, including after debrief. Configure distribution and filters separately.",
+          "uuid": "beaf9b72-a8f2-4525-bd90-8b9470165fef"
+        }
+      ]
+    },
+    {
+      "predicate": "scenario",
+      "entry": [
+        {
+          "value": "nacre-01",
+          "expanded": "NACRE-01 · Delta Port",
+          "description": "Assess a dispatch delay and share findings with a second team.",
+          "uuid": "f76a5899-c157-45c8-aee4-172e29b2d1b2"
+        },
+        {
+          "value": "nacre-02",
+          "expanded": "NACRE-02 · Telecom defence",
+          "description": "Evaluate synthetic indicators and retire a withdrawn indicator.",
+          "uuid": "b8a01bb0-a1c9-4544-9f67-648f553ebb58"
+        },
+        {
+          "value": "nacre-03",
+          "expanded": "NACRE-03 · Invoice investigation",
+          "description": "Trace an invoice lure and share a restricted event extension.",
+          "uuid": "0d5771ff-11c2-4881-a9b6-96a3f95c47fd"
+        },
+        {
+          "value": "nacre-04",
+          "expanded": "NACRE-04 · Who cleared Delta Port?",
+          "description": "Review conflicting reports and track a correction.",
+          "uuid": "4b76f7c7-a630-4aa0-abbb-6f8890540b37"
+        },
+        {
+          "value": "bj-17",
+          "expanded": "BJ-17 · Basin Junction",
+          "description": "Compare dispatch and receipt reports by pump model.",
+          "uuid": "e794167f-f749-4a4a-9f20-0b58b13af966"
+        },
+        {
+          "value": "power-outage",
+          "expanded": "Power outage",
+          "description": "Trace cascading effects of an electricity disruption.",
+          "uuid": "fc363161-adeb-4f65-9883-a1b1a72dbf3d"
+        },
+        {
+          "value": "telecom-outage",
+          "expanded": "Telecom outage",
+          "description": "Compare routes after the loss of a relay.",
+          "uuid": "73654715-f106-4ab4-985e-9c2f856e8947"
+        },
+        {
+          "value": "supply-delay",
+          "expanded": "Supply delay",
+          "description": "Decide when to warn a port about a delayed shipment.",
+          "uuid": "22258d71-ae85-480a-83ed-37218b6d6ecb"
+        },
+        {
+          "value": "public-communication",
+          "expanded": "Public communication",
+          "description": "Coordinate a public update across countries and sectors.",
+          "uuid": "68546e61-455c-4256-85d7-d6b171347699"
+        },
+        {
+          "value": "cross-border-notification",
+          "expanded": "Cross-border notification",
+          "description": "Coordinate notifications for emergency peering and rerouting.",
+          "uuid": "51570a55-3d61-45b6-858c-731eb4900543"
+        },
+        {
+          "value": "extension-case",
+          "expanded": "Extension tabletop case",
+          "description": "Use a case from an extension guide. Add its extension tag.",
+          "uuid": "862dfed0-3dec-486e-af52-63957c348fd5"
+        },
+        {
+          "value": "custom",
+          "expanded": "Custom scenario",
+          "description": "Record the local scenario identifier in the event title or report.",
+          "uuid": "f841c097-7cc2-4e46-92bf-e5b2c4d3b1fa"
+        }
+      ]
+    },
+    {
+      "predicate": "setting",
+      "entry": [
+        {
+          "value": "nacre",
+          "expanded": "Nacre",
+          "description": "The surface countries and infrastructure of Nacre.",
+          "uuid": "fcfc4a93-01de-4a18-a73b-897072a0ef05"
+        },
+        {
+          "value": "veyra",
+          "expanded": "Veyra",
+          "description": "The inhabited caverns beneath Nacre and their surface crossings.",
+          "uuid": "d91cd9aa-96d7-4edf-84b9-1bce6cc882aa"
+        }
+      ]
+    },
+    {
+      "predicate": "extension",
+      "entry": [
+        {
+          "value": "agriculture",
+          "expanded": "Agriculture and food production",
+          "description": "Uses records or context from the agriculture world extension.",
+          "uuid": "9b659881-80b7-40fb-863c-82f21a39dbee"
+        },
+        {
+          "value": "air-force",
+          "expanded": "Air force",
+          "description": "Uses records or context from the air-force world extension.",
+          "uuid": "3ba815b0-8561-4e91-9276-1a153877f065"
+        },
+        {
+          "value": "arms-manufacturers",
+          "expanded": "Arms manufacturers",
+          "description": "Uses records or context from the arms-manufacturers world extension.",
+          "uuid": "c962b9fc-2673-42e5-ae1f-4d954dff98e1"
+        },
+        {
+          "value": "army",
+          "expanded": "Army",
+          "description": "Uses records or context from the army world extension.",
+          "uuid": "42d11ff8-95aa-4592-bb4a-339d4a5fd6f7"
+        },
+        {
+          "value": "attribution-assessments",
+          "expanded": "Attribution assessments",
+          "description": "Uses records or context from the attribution-assessments world extension.",
+          "uuid": "4ee21615-65ec-46c8-bb91-56e6062b6a29"
+        },
+        {
+          "value": "aviation",
+          "expanded": "Civil aviation",
+          "description": "Uses records or context from the aviation world extension.",
+          "uuid": "73dcfacc-db14-45a1-ba7a-09517041fab0"
+        },
+        {
+          "value": "campaigns",
+          "expanded": "Threat actor campaigns",
+          "description": "Uses records or context from the campaigns world extension.",
+          "uuid": "ccda9eb4-e546-4333-a2e8-8e2873cd3060"
+        },
+        {
+          "value": "chemical-industry",
+          "expanded": "Chemical industry",
+          "description": "Uses records or context from the chemical-industry world extension.",
+          "uuid": "84c34cfb-1c0d-4039-92d0-c000ec46b2af"
+        },
+        {
+          "value": "civil-humanitarian",
+          "expanded": "Civil and humanitarian services",
+          "description": "Uses records or context from the civil-humanitarian world extension.",
+          "uuid": "8a01a8a1-d29f-42be-92d9-af16e0a124a3"
+        },
+        {
+          "value": "coast-guard",
+          "expanded": "Coast guard",
+          "description": "Uses records or context from the coast-guard world extension.",
+          "uuid": "80a49cbf-d4fe-41f1-94bb-5896d85cfbcc"
+        },
+        {
+          "value": "communities",
+          "expanded": "Communities",
+          "description": "Uses records or context from the communities world extension.",
+          "uuid": "e90ddfbc-074e-4a78-8ceb-66ab82c2cece"
+        },
+        {
+          "value": "country-flags",
+          "expanded": "Flags",
+          "description": "Uses records or context from the country-flags world extension.",
+          "uuid": "963d949f-5a46-4531-8615-569e704c9c61"
+        },
+        {
+          "value": "criminal-groups",
+          "expanded": "Criminal groups",
+          "description": "Uses records or context from the criminal-groups world extension.",
+          "uuid": "80ce4a6d-837c-492e-b7c6-b648c3b5a89b"
+        },
+        {
+          "value": "cti-reports",
+          "expanded": "CTI providers and intelligence reports",
+          "description": "Uses records or context from the cti-reports world extension.",
+          "uuid": "7b58560e-e26b-4210-8976-504323125c20"
+        },
+        {
+          "value": "cyber-incidents",
+          "expanded": "Cyber incidents",
+          "description": "Uses records or context from the cyber-incidents world extension.",
+          "uuid": "ecfcb7b9-a251-46ab-9073-e13e3ece9792"
+        },
+        {
+          "value": "datacenters",
+          "expanded": "Data centers",
+          "description": "Uses records or context from the datacenters world extension.",
+          "uuid": "ed555168-7390-4a57-ab9a-e2fa169a38c1"
+        },
+        {
+          "value": "dns",
+          "expanded": "DNS root servers and infrastructure",
+          "description": "Uses records or context from the dns world extension.",
+          "uuid": "ef9e76ff-0553-4700-bc2f-d08ba448c486"
+        },
+        {
+          "value": "electricity",
+          "expanded": "Electricity",
+          "description": "Uses records or context from the electricity world extension.",
+          "uuid": "ceffe196-d306-451f-a18b-c841c2e593f7"
+        },
+        {
+          "value": "financial-institutions",
+          "expanded": "Financial institutions",
+          "description": "Uses records or context from the financial-institutions world extension.",
+          "uuid": "7fa18770-c315-444b-b3a2-d888d370848e"
+        },
+        {
+          "value": "government",
+          "expanded": "Government and public administration",
+          "description": "Uses records or context from the government world extension.",
+          "uuid": "75235da5-42f1-47d2-adb4-602eb2891b3e"
+        },
+        {
+          "value": "illicit-drugs",
+          "expanded": "Illicit drug production",
+          "description": "Uses records or context from the illicit-drugs world extension.",
+          "uuid": "9847007f-0a1e-4f0f-be50-096ced14d04e"
+        },
+        {
+          "value": "intelligence-organisations",
+          "expanded": "Intelligence organisations",
+          "description": "Uses records or context from the intelligence-organisations world extension.",
+          "uuid": "0d3e62a9-0abf-4eb0-a01d-bac7f270ed0f"
+        },
+        {
+          "value": "licit-drugs",
+          "expanded": "Licit drug production",
+          "description": "Uses records or context from the licit-drugs world extension.",
+          "uuid": "0d93c0dd-2de8-4ceb-a6ac-8f0fdf8976a0"
+        },
+        {
+          "value": "malware-tools",
+          "expanded": "Malware families and tools",
+          "description": "Uses records or context from the malware-tools world extension.",
+          "uuid": "ebbcc6a7-fa1b-47b3-8110-e80673a973be"
+        },
+        {
+          "value": "marines",
+          "expanded": "Marines",
+          "description": "Uses records or context from the marines world extension.",
+          "uuid": "88c19414-4e20-49b1-9143-d01f7b3ce911"
+        },
+        {
+          "value": "media",
+          "expanded": "Media companies and interference",
+          "description": "Uses records or context from the media world extension.",
+          "uuid": "60db7331-203e-4283-8b24-295489d499c5"
+        },
+        {
+          "value": "microelectronics",
+          "expanded": "Microelectronics and computer manufacturing",
+          "description": "Uses records or context from the microelectronics world extension.",
+          "uuid": "fd19bc8a-6f0e-45ee-b9de-84228041e775"
+        },
+        {
+          "value": "military-aviation",
+          "expanded": "Military aviation",
+          "description": "Uses records or context from the military-aviation world extension.",
+          "uuid": "71b0f9ca-acbc-42ca-813e-50406b1ffbbe"
+        },
+        {
+          "value": "navy",
+          "expanded": "Navy",
+          "description": "Uses records or context from the navy world extension.",
+          "uuid": "8341f908-b958-48e2-8191-01d5e3f41835"
+        },
+        {
+          "value": "nuclear-arsenals",
+          "expanded": "Nuclear arsenal declarations",
+          "description": "Uses records or context from the nuclear-arsenals world extension.",
+          "uuid": "19421da8-4f49-4408-92f2-b96d28ae7564"
+        },
+        {
+          "value": "oil-refining",
+          "expanded": "Oil production and refining",
+          "description": "Uses records or context from the oil-refining world extension.",
+          "uuid": "44c26235-6063-4eb4-a64d-b118065c16cc"
+        },
+        {
+          "value": "rare-materials",
+          "expanded": "Rare materials",
+          "description": "Uses records or context from the rare-materials world extension.",
+          "uuid": "403072c2-e82b-452a-9d68-fd21f532e5b6"
+        },
+        {
+          "value": "response-teams",
+          "expanded": "CERTs, CSIRTs and information sharing",
+          "description": "Uses records or context from the response-teams world extension.",
+          "uuid": "8f318440-9f16-4e8b-99f2-06a3d6c3b6e9"
+        },
+        {
+          "value": "satellite-communications",
+          "expanded": "Satellite communications",
+          "description": "Uses records or context from the satellite-communications world extension.",
+          "uuid": "ee8739c4-b0bc-4079-913b-435733fc160b"
+        },
+        {
+          "value": "satellite-navigation",
+          "expanded": "Waymark satellite navigation",
+          "description": "Uses records or context from the satellite-navigation world extension.",
+          "uuid": "6d1c88d5-1a77-4ff2-b246-53bed940fe99"
+        },
+        {
+          "value": "seismic",
+          "expanded": "Seismic hazards",
+          "description": "Uses records or context from the seismic world extension.",
+          "uuid": "62ecabee-51f7-4c75-83c4-58acf4bb2441"
+        },
+        {
+          "value": "social-media",
+          "expanded": "Social media, influencers and fake accounts",
+          "description": "Uses records or context from the social-media world extension.",
+          "uuid": "0ea6af78-89fe-48f7-ac6a-326226bed457"
+        },
+        {
+          "value": "social-posts",
+          "expanded": "Social posts and disinformation narratives",
+          "description": "Uses records or context from the social-posts world extension.",
+          "uuid": "f01b5031-0754-458d-b9d1-e9674754ffe8"
+        },
+        {
+          "value": "space-force",
+          "expanded": "Space force",
+          "description": "Uses records or context from the space-force world extension.",
+          "uuid": "1dc438c0-5f72-4389-be9f-b1669092cfdd"
+        },
+        {
+          "value": "telecom",
+          "expanded": "Telecommunications",
+          "description": "Uses records or context from the telecom world extension.",
+          "uuid": "e251c031-6f5e-42f2-8412-3cf717952653"
+        },
+        {
+          "value": "threat-actors",
+          "expanded": "Threat actors, targets and ATT&CK techniques",
+          "description": "Uses records or context from the threat-actors world extension.",
+          "uuid": "3c1ade93-11b8-4342-ba3c-d272440b76e1"
+        },
+        {
+          "value": "transport",
+          "expanded": "Transport and logistics",
+          "description": "Uses records or context from the transport world extension.",
+          "uuid": "6fd00e1d-7d35-4165-be26-d977b6bca0b0"
+        },
+        {
+          "value": "vulnerabilities",
+          "expanded": "Software and hardware vulnerabilities",
+          "description": "Uses records or context from the vulnerabilities world extension.",
+          "uuid": "69904957-5374-4e3c-9665-9eae662b84c1"
+        },
+        {
+          "value": "water-supply",
+          "expanded": "Water supply",
+          "description": "Uses records or context from the water-supply world extension.",
+          "uuid": "814024b7-8bcd-4978-b2ae-21aca83bb8f4"
+        }
+      ]
+    },
+    {
+      "predicate": "depth",
+      "entry": [
+        {
+          "value": "setting",
+          "expanded": "Setting only",
+          "description": "Use fictional geography or names as narrative context.",
+          "uuid": "70bd00c1-6da0-4d89-b801-227f91db6186"
+        },
+        {
+          "value": "entities",
+          "expanded": "Entities",
+          "description": "Identify specific world records such as a country, facility or actor.",
+          "uuid": "620cafd5-d798-481d-baeb-ec6d039d0844"
+        },
+        {
+          "value": "relationships",
+          "expanded": "Relationships",
+          "description": "Use links between records to assess dependencies or impact.",
+          "uuid": "b8bcf504-452c-47fa-a609-fcc839d69d9c"
+        },
+        {
+          "value": "simulation",
+          "expanded": "Simulation",
+          "description": "Use modelled dependencies to change exercise state in response to participant decisions.",
+          "uuid": "0f0483cc-7024-4fc9-a69f-51e1f90d54a0"
+        }
+      ]
+    },
+    {
+      "predicate": "level",
+      "entry": [
+        {
+          "value": "technical",
+          "expanded": "Technical",
+          "description": "Examine individual observations, objects or indicators.",
+          "uuid": "d7eae690-80d3-480b-a97b-3c9fe88ebc2f"
+        },
+        {
+          "value": "tactical",
+          "expanded": "Tactical",
+          "description": "Choose immediate response actions for a team or site.",
+          "uuid": "da87c9a0-5804-4b72-9405-4aa9e00f7d6d"
+        },
+        {
+          "value": "operational",
+          "expanded": "Operational",
+          "description": "Coordinate resources and actions across teams or organisations.",
+          "uuid": "3593d546-e3ac-4286-9493-ef58622e08a9"
+        },
+        {
+          "value": "strategic",
+          "expanded": "Strategic",
+          "description": "Set policy, risk priorities or crisis direction at leadership level.",
+          "uuid": "3de3992f-4290-4382-9baa-cdc436afbacf"
+        }
+      ]
+    },
+    {
+      "predicate": "mode",
+      "entry": [
+        {
+          "value": "tabletop",
+          "expanded": "Tabletop",
+          "description": "Discuss a hypothetical situation and agree on decisions.",
+          "uuid": "b3ff017f-7d9c-4d96-9c01-7543e6641f9c"
+        },
+        {
+          "value": "hands-on",
+          "expanded": "Hands-on lab",
+          "description": "Work with synthetic data in isolated tools.",
+          "uuid": "f0c119f6-c8c3-4e01-b1d5-840a5d472c10"
+        },
+        {
+          "value": "replay",
+          "expanded": "Replay",
+          "description": "Step through a prepared sequence of observations.",
+          "uuid": "06b2cee9-2337-4ae2-aee2-fb0f456bf928"
+        },
+        {
+          "value": "simulation",
+          "expanded": "Interactive simulation",
+          "description": "Respond to evolving conditions in a controlled environment.",
+          "uuid": "98f66b47-aa54-471c-bd80-c77085ca82db"
+        },
+        {
+          "value": "sharing",
+          "expanded": "Information exchange",
+          "description": "Practise controlled exchange between exercise participants.",
+          "uuid": "5ce6737e-3236-4ec5-a67d-589c12befeec"
+        }
+      ]
+    },
+    {
+      "predicate": "role",
+      "entry": [
+        {
+          "value": "background",
+          "expanded": "Background",
+          "description": "Provide context before a decision.",
+          "uuid": "b0541671-fcc6-4648-9717-8033aadd7953"
+        },
+        {
+          "value": "inject",
+          "expanded": "Inject",
+          "description": "Introduce new evidence or a change in conditions.",
+          "uuid": "1dad75ee-fbe8-47ac-84de-b23ba0da6200"
+        },
+        {
+          "value": "response",
+          "expanded": "Participant response",
+          "description": "Record an action or decision by participants.",
+          "uuid": "b4dbdcbe-002d-4732-8ec1-7e432c284700"
+        },
+        {
+          "value": "assessment",
+          "expanded": "Assessment",
+          "description": "Document judgements and supporting evidence.",
+          "uuid": "cab4d273-3330-4781-b430-23ebf62cd8bf"
+        },
+        {
+          "value": "correction",
+          "expanded": "Correction or withdrawal",
+          "description": "Revise earlier information or withdraw an indicator.",
+          "uuid": "1d7a8a0f-d482-46b3-8842-caf7d643e6b1"
+        },
+        {
+          "value": "ground-truth",
+          "expanded": "Controller ground truth",
+          "description": "Keep the expected outcome restricted to exercise control.",
+          "uuid": "c09a0b1c-e8bb-4e07-9805-7adba09a85ef"
+        },
+        {
+          "value": "debrief",
+          "expanded": "Debrief",
+          "description": "Capture lessons and follow-up actions.",
+          "uuid": "9afcc939-6eac-4ffd-905c-9f42680d03cb"
+        }
+      ]
+    },
+    {
+      "predicate": "handover",
+      "entry": [
+        {
+          "value": "hold",
+          "expanded": "Hold",
+          "description": "Keep the event with its originator pending review.",
+          "uuid": "53d67364-30ed-4f78-869b-3b82a195dbb6"
+        },
+        {
+          "value": "approved",
+          "expanded": "Approved for exercise participants",
+          "description": "Permit consideration for exchange within the designated exercise sharing group only.",
+          "uuid": "24f013f9-737d-43c6-8a72-42f6b3b45f47"
+        }
+      ]
+    }
+  ]
+}

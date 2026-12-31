@@ -1,7 +1,7 @@
 {
   "namespace": "runtime-packer",
   "description": "Runtime or software packer used to combine compressed or encrypted data with the decompression or decryption code. This code can add additional obfuscations mechanisms including polymorphic-packer, virtualization or other obfuscation techniques. This taxonomy lists all the known or official packer used for legitimate use or for packing malicious binaries.",
-  "version": 3,
+  "version": 4,
   "predicates": [
     {
       "value": "dex",
@@ -99,6 +99,36 @@
           "uuid": "7e9a9806-0034-5f2d-8afb-69986d6207c5"
         },
         {
+          "value": "code-virtualizer",
+          "expanded": "Code Virtualizer",
+          "uuid": "d7c6c5bb-258f-5414-aae4-8b221ddb1448"
+        },
+        {
+          "value": "dacryfile",
+          "expanded": "Dacryfile",
+          "uuid": "000abb04-2ea3-53c0-9bf0-33887bd72cd8"
+        },
+        {
+          "value": "elf-cryptor",
+          "expanded": "ELF-Cryptor",
+          "uuid": "53a502e2-484b-5b00-9f87-d7208cf8fac1"
+        },
+        {
+          "value": "elf-encrypter",
+          "expanded": "ELF-Encrypter",
+          "uuid": "c89ea343-43de-59e5-a0fd-719bb9d8b029"
+        },
+        {
+          "value": "elf-packer",
+          "expanded": "ELF-Packer",
+          "uuid": "29e90a85-04d7-5cb0-bb1e-30b8548a32c2"
+        },
+        {
+          "value": "elfcrypt",
+          "expanded": "ELFcrypt",
+          "uuid": "5a08170f-4a69-5127-a34e-182dbb8f2a84"
+        },
+        {
           "value": "elfuck",
           "expanded": "ELFuck",
           "uuid": "26d85708-6862-5631-a879-3da373e3e918"
@@ -112,6 +142,11 @@
           "value": "gzexe",
           "expanded": "GzExe",
           "uuid": "4e56f58c-89d1-59ea-b6cc-29e49de8c3b2"
+        },
+        {
+          "value": "kiteshield",
+          "expanded": "Kiteshield",
+          "uuid": "f92b1143-7784-5771-913f-db6397eac1f6"
         },
         {
           "value": "m0dern_p4cker",
@@ -132,6 +167,16 @@
           "value": "papaw",
           "expanded": "Papaw",
           "uuid": "f0ae6a96-5d6f-5989-b86c-db18dc081471"
+        },
+        {
+          "value": "pocrypt",
+          "expanded": "PoCrypt",
+          "uuid": "b03fe8a3-aebd-5749-90c2-ba324cb6010c"
+        },
+        {
+          "value": "sherlocked",
+          "expanded": "Sherlocked",
+          "uuid": "a9a6cb8f-250d-5182-a347-f54b34638841"
         },
         {
           "value": "shiva",
@@ -158,6 +203,11 @@
     {
       "predicate": "macho",
       "entry": [
+        {
+          "value": "code-virtualizer",
+          "expanded": "Code Virtualizer",
+          "uuid": "2386c73c-c853-534f-8b60-640c269e368c"
+        },
         {
           "value": "eleckey",
           "expanded": "ElecKey",
@@ -264,6 +314,11 @@
           "uuid": "a8234a80-2410-5676-bdeb-2457a3084b1e"
         },
         {
+          "value": "backpack",
+          "expanded": "Backpack",
+          "uuid": "0c626ddf-bb70-5657-b72f-5f08973c2f1e"
+        },
+        {
           "value": "bero",
           "expanded": "BeRo EXE Packer",
           "uuid": "4cf05a08-d9e0-5baf-971f-6d6ba41726d0"
@@ -272,6 +327,11 @@
           "value": "boxedapp-packer",
           "expanded": "BoxedApp Packer",
           "uuid": "120a2c58-271b-5977-bb50-04fd1287469e"
+        },
+        {
+          "value": "ccg-packer",
+          "expanded": "CCG Packer",
+          "uuid": "f64a32b5-6727-5cda-94c1-839b29567363"
         },
         {
           "value": "cexe",
@@ -302,6 +362,11 @@
           "value": "dotbundle",
           "expanded": "dotBundle",
           "uuid": "aca5915a-2a2c-54c9-a964-83fc8c2afe3c"
+        },
+        {
+          "value": "dotnetz",
+          "expanded": ".NETZ",
+          "uuid": "c92eac9d-d1b3-5a78-90ea-db95def8c417"
         },
         {
           "value": "dragon-armor",
@@ -367,6 +432,11 @@
           "value": "hxor-packer",
           "expanded": "hXOR Packer",
           "uuid": "dba074ad-ce8b-5875-b258-bbe884f5d0ca"
+        },
+        {
+          "value": "hyperion",
+          "expanded": "Hyperion",
+          "uuid": "d322aabe-9a78-55fe-b9ff-e9c01d558632"
         },
         {
           "value": "jdpack",
@@ -489,6 +559,11 @@
           "uuid": "bca51963-14fc-59f6-b75c-5bbc2c3dc77d"
         },
         {
+          "value": "pypepacker",
+          "expanded": "PyPePacker",
+          "uuid": "195c5b66-066a-5212-8f60-efb585e32526"
+        },
+        {
           "value": "rlpack-basic",
           "expanded": "RLPack Basic",
           "uuid": "b56fe2e7-11f5-5448-af03-5cd6de39dfe4"
@@ -504,6 +579,11 @@
           "uuid": "2040e30d-bade-5cb6-ba5e-4e8011b4ddaf"
         },
         {
+          "value": "silent_packer",
+          "expanded": "Silent_Packer",
+          "uuid": "2adda114-37e9-50f6-ba46-93a2d676300b"
+        },
+        {
           "value": "simpledpack",
           "expanded": "SimpleDpack",
           "uuid": "e91b9b55-799c-5d38-805c-d73908189c7a"
@@ -517,6 +597,11 @@
           "value": "squishy",
           "expanded": "Squishy",
           "uuid": "31d241e0-06f8-5a21-b79e-c02005303923"
+        },
+        {
+          "value": "svkp",
+          "expanded": "SVKP",
+          "uuid": "527b65aa-52b8-51fb-acbb-bf97b01142d1"
         },
         {
           "value": "telock",
@@ -559,6 +644,11 @@
           "uuid": "b8735f2f-c71a-5d2f-a175-50a3b9754a20"
         },
         {
+          "value": "windows-pe-packer",
+          "expanded": "Windows-PE-Packer",
+          "uuid": "94c54b45-47ac-5918-ab8e-cdf3533d1fc0"
+        },
+        {
           "value": "winupack",
           "expanded": "WinUPack",
           "uuid": "22ec4950-fe47-5345-848a-318aff062578"
@@ -572,6 +662,11 @@
           "value": "xcomp-xpack",
           "expanded": "XComp/XPack",
           "uuid": "86692522-8db1-581d-b2ef-2268bdf45907"
+        },
+        {
+          "value": "xorpacker",
+          "expanded": "xorPacker",
+          "uuid": "65d6549f-a6e5-5612-b931-b565e7af85f8"
         },
         {
           "value": "yoda-crypter",
