@@ -1,0 +1,61 @@
+{
+  "namespace": "ripe-atlas",
+  "description": "Origin and collection status of RIPE Atlas measurements created or imported from MISP.",
+  "version": 2,
+  "expanded": "RIPE Atlas",
+  "type": [
+    "attribute"
+  ],
+  "predicates": [
+    {
+      "value": "status",
+      "expanded": "Status",
+      "description": "On a ripe-atlas-measurement object, where the measurement came from. On a ripe-atlas-result object, how the collection ended. Set on the msm-id attribute.",
+      "exclusive": true,
+      "uuid": "7cb9a1c1-4261-51ab-801a-bae80163b489"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "status",
+      "entry": [
+        {
+          "value": "launched",
+          "expanded": "Launched",
+          "description": "The measurement was launched on RIPE Atlas from MISP. Used on ripe-atlas-measurement objects.",
+          "colour": "#337ab7",
+          "uuid": "f9d2d756-dfd2-585f-8ed0-6c15c330eb20"
+        },
+        {
+          "value": "imported",
+          "expanded": "Imported",
+          "description": "The measurement was created outside MISP and its measurement ID was entered manually by the analyst. Used on ripe-atlas-measurement objects.",
+          "colour": "#777777",
+          "uuid": "78869190-895b-5cb4-9a0a-b55d69590083"
+        },
+        {
+          "value": "collected",
+          "expanded": "Collected",
+          "description": "The results were collected and the measurement is complete. Used on ripe-atlas-result objects.",
+          "colour": "#5cb85c",
+          "uuid": "e4f08378-0365-5dff-8f0a-8870f1538a5c"
+        },
+        {
+          "value": "partial",
+          "expanded": "Partial",
+          "description": "Partial results were collected; the measurement may still return more. Used on ripe-atlas-result objects.",
+          "colour": "#5bc0de",
+          "uuid": "c02e7a6c-157d-590d-9476-5ae32238ac51"
+        },
+        {
+          "value": "failed",
+          "expanded": "Failed",
+          "description": "The measurement failed or was stopped without delivering usable results. Used on ripe-atlas-result objects.",
+          "colour": "#d9534f",
+          "uuid": "757fb8e4-4a76-5bb3-b87f-14a7e9fd7f9d"
+        }
+      ]
+    }
+  ],
+  "uuid": "c24fb09f-8c1d-5db0-8fa1-cebf340f483b"
+}

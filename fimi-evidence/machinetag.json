@@ -1,0 +1,95 @@
+{
+  "namespace": "fimi-evidence",
+  "expanded": "Foreign Information Manipulation and Interference (FIMI) evidence",
+  "description": "Classify the scope and question of an individual FIMI judgment. A tag identifies what was assessed without asserting a finding, actor or level of confidence.",
+  "version": 1,
+  "type": [
+    "attribute"
+  ],
+  "refs": [
+    "https://doi.org/10.3389/fcomm.2026.2006858"
+  ],
+  "predicates": [
+    {
+      "value": "scope",
+      "expanded": "Unit of analysis",
+      "description": "Choose the unit addressed by this judgment. Separate claims at different levels.",
+      "exclusive": true,
+      "uuid": "dffcf63e-1c1c-5036-b874-190db412a271"
+    },
+    {
+      "value": "claim-type",
+      "expanded": "Question assessed",
+      "description": "Apply to the judgment attribute. Record the evidence, reasoning and confidence separately.",
+      "exclusive": true,
+      "uuid": "79f5db7c-d374-5df4-9609-8836ae50ca8e"
+    }
+  ],
+  "values": [
+    {
+      "predicate": "scope",
+      "entry": [
+        {
+          "value": "incident",
+          "expanded": "Incident",
+          "description": "A bounded occurrence, such as a notice appearing on one channel.",
+          "uuid": "8e1b57a3-854d-5b40-b86c-77ce689637b8"
+        },
+        {
+          "value": "operation",
+          "expanded": "Operation",
+          "description": "Activity linking incidents through execution, actors, timing or infrastructure.",
+          "uuid": "865070b1-5f34-5850-aa83-babcd51b10fe"
+        },
+        {
+          "value": "campaign",
+          "expanded": "Campaign",
+          "description": "A broader pattern of operations assessed against a strategic objective over time.",
+          "uuid": "8aab9ce4-a5bd-5296-8818-7b022f810f55"
+        }
+      ]
+    },
+    {
+      "predicate": "claim-type",
+      "entry": [
+        {
+          "value": "appearance",
+          "expanded": "Appearance",
+          "description": "Whether, where and when an item appeared or was distributed.",
+          "uuid": "7af35261-d4ba-5491-b360-8d0bb9fb484f"
+        },
+        {
+          "value": "authenticity",
+          "expanded": "Authenticity",
+          "description": "Whether an item, account or statement is genuine or misrepresents its origin.",
+          "uuid": "0dc10ded-cc95-59af-8fd1-59d4821d37c8"
+        },
+        {
+          "value": "coordination",
+          "expanded": "Coordination",
+          "description": "Whether apparently related actions reflect coordinated activity.",
+          "uuid": "bf6878fa-3e14-5f64-a9e1-3ce6eea9d34d"
+        },
+        {
+          "value": "attribution",
+          "expanded": "Attribution",
+          "description": "Who conducted, sponsored or directed the activity, including whether foreign involvement is supported.",
+          "uuid": "b7d421a2-3c3d-5aa9-b73f-31af9cf26b3c"
+        },
+        {
+          "value": "effect",
+          "expanded": "Effect",
+          "description": "What audience or strategic outcome the activity had. Distinguish exposure and engagement from changes in beliefs or behavior.",
+          "uuid": "236e8f75-ea74-5a00-bd37-a454879f8f5e"
+        },
+        {
+          "value": "response",
+          "expanded": "Response",
+          "description": "What intervention occurred or what outcome the intervention achieved.",
+          "uuid": "944e61fe-2213-5043-a2d1-8c58d16ef894"
+        }
+      ]
+    }
+  ],
+  "uuid": "ca391aae-e3b8-5ad1-83c2-1ff4f0842568"
+}
