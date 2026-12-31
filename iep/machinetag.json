@@ -1,7 +1,7 @@
 {
   "namespace": "iep",
   "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) framework",
-  "version": 2,
+  "version": 3,
   "predicates": [
     {
       "value": "commercial-use",
@@ -161,7 +161,7 @@
       "entry": [
         {
           "value": "NONE",
-          "expanded": "Recipients MUST contact the Providers before acting upon the information received.",
+          "expanded": "Recipients MUST NOT act upon the information received.",
           "uuid": "20480dc6-274f-592c-b490-cfc4a0e593a3"
         },
         {

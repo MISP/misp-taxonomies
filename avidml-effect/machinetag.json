@@ -4,7 +4,7 @@
   "refs": [
     "https://github.com/avidml/avid-schema/tree/main/taxonomy"
   ],
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "security",
@@ -197,7 +197,7 @@
           "uuid": "c4ad7ada-91cb-4640-8f21-3dda6cbbaf07"
         },
         {
-          "value": "E0100",
+          "value": "E0402",
           "expanded": "Generative Disinformation",
           "description": "Generated algorithmically (e.g. Deep Fakes).",
           "uuid": "9f7be163-fb5f-48ef-98ba-9647ee697e50"

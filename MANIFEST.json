@@ -131,7 +131,7 @@
     {
       "description": "AVIDML import of the AVID effect taxonomy. The domains, categories, and subcategories in this view provide a risk surface for the AI artifact being evaluated, whether it is a dataset, model, or whole system.",
       "name": "avidml-effect",
-      "version": 1
+      "version": 2
     },
     {
       "description": "AVIDML import of a structured taxonomy for Large Language Model (LLM) adversarial threats, including prompt injection, role override, execution hijack, information disclosure, output manipulation, and multi-agent exploitation, derived from the InjectLab project.",
@@ -566,7 +566,7 @@
     {
       "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) framework",
       "name": "iep",
-      "version": 2
+      "version": 3
     },
     {
       "description": "Forum of Incident Response and Security Teams (FIRST) Information Exchange Policy (IEP) v2.0 Policy",
@@ -1020,5 +1020,5 @@
     }
   ],
   "url": "https://raw.githubusercontent.com/MISP/misp-taxonomies/main/",
-  "version": "20261231"
+  "version": "20270101"
 }
