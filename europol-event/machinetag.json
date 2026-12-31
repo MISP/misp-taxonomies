@@ -2,7 +2,7 @@
   "namespace": "europol-event",
   "expanded": "Europol type of events taxonomy",
   "description": "This taxonomy was designed to describe the type of events",
-  "version": 1,
+  "version": 2,
   "predicates": [
     {
       "value": "infected-by-known-malware",
@@ -24,8 +24,8 @@
     },
     {
       "value": "c&c-server-hosting",
-      "expanded": "Hosting of malware on web page",
-      "description": "Web page disseminating one or various types of malware.",
+      "expanded": "C&C server hosting",
+      "description": "Hosting of a command and control (C&C) server.",
       "uuid": "4b65f512-74ff-53e0-9f15-bd63c66b8a33"
     },
     {
