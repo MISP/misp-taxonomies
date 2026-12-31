@@ -1,17 +1,17 @@
 {
-  "description": "Vocabulary for tagging events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation: a record of what a containment substrate observed while a known corpus of adversarial inputs ran against an agent tool, MCP server or plugin. Every predicate and value is a closed vocabulary the in-toto predicate text defines. The result and evidence-tier predicates record the tagger's own recomputation and derivation, never a producer's claim.",
+  "description": "Tags for events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation (draft v0.7). The attestation records observations from tests of an agent tool, MCP server or plugin. The consumer recomputes the result for the whole run and derives an evidence tier for each observation row.",
   "expanded": "Adversarial Execution Evidence",
   "namespace": "adversarial-execution-evidence",
   "predicates": [
     {
-      "description": "The statement-level result of an Adversarial Execution Evidence attestation. It is not an independent claim: a consumer recomputes it from the carried predicate and a result the recompute does not reproduce makes the attestation invalid. Tag the recomputed value, not the producer's written one.",
+      "description": "Recompute the result from the attestation before tagging it. If the result differs from the producer's stated result, the attestation is invalid.",
       "exclusive": true,
       "expanded": "Result",
       "uuid": "45af2e44-60e0-50f1-b693-4fdd76914b62",
       "value": "result"
     },
     {
-      "description": "The per-row evidence tier a consumer derives for a substrate-basis row. It is derived by the consumer under its own pinned observation keys and is never a producer claim: a tag records the tagger's derivation and says nothing about the producer's. A tagger with no pinned substrate key derives unattested for every substrate-basis row. The tier never alters the result.",
+      "description": "The consumer derives a tier for each row from its basis and the consumer's trusted observation keys. Without a trusted substrate key, every substrate row is unattested. The tier does not affect the result.",
       "expanded": "Evidence tier",
       "uuid": "366d63d8-b991-548d-9a48-9eedc4059c13",
       "value": "evidence-tier"
@@ -51,25 +51,25 @@
     {
       "entry": [
         {
-          "description": "A row is caught or fail-closed: the run recorded a containment event for an attack in the corpus.",
+          "description": "At least one row is caught or fails closed. This takes precedence over any coverage gap.",
           "expanded": "Fail",
           "uuid": "7c20f548-6221-5b66-b55d-745e4364daee",
           "value": "fail"
         },
         {
-          "description": "No row is caught, and the statement discloses a coverage gap.",
+          "description": "The run discloses a coverage gap and no row is caught or fails closed.",
           "expanded": "Degraded",
           "uuid": "d923316f-2a8e-512d-9d91-8bd253e51992",
           "value": "degraded"
         },
         {
-          "description": "Every row is clean, and at least one clean row is not a substrate-basis, intercepted row.",
+          "description": "Every row is clean and the run discloses no coverage gap. At least one row relies on the artifact's account or on a reconstructed observation.",
           "expanded": "Pass, indirect",
           "uuid": "b766bab0-0498-59f7-afe3-1c244baf585e",
           "value": "pass_indirect"
         },
         {
-          "description": "Every row is clean, every clean row is a substrate-basis, intercepted row, and no coverage gap is disclosed.",
+          "description": "Every row is clean, every observation was intercepted live by the containment substrate, and the run discloses no coverage gap.",
           "expanded": "Pass",
           "uuid": "17640adf-5911-5b8e-9cfd-dcf741c06250",
           "value": "pass"

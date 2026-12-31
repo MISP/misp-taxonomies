@@ -72,7 +72,7 @@ The Admiralty Scale or Ranking (also called the NATO System) is used to rank the
 ### adversarial-execution-evidence
 
 [adversarial-execution-evidence](https://github.com/MISP/misp-taxonomies/tree/main/adversarial-execution-evidence) :
-Vocabulary for tagging events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation: a record of what a containment substrate observed while a known corpus of adversarial inputs ran against an agent tool, MCP server or plugin. Every predicate and value is a closed vocabulary the in-toto predicate text defines. The result and evidence-tier predicates record the tagger's own recomputation and derivation, never a producer's claim. [Overview](https://www.misp-project.org/taxonomies.html#_adversarial_execution_evidence)
+Tags for events, indicators and reports that cite an in-toto Adversarial Execution Evidence attestation (draft v0.7). The attestation records observations from tests of an agent tool, MCP server or plugin. The consumer recomputes the result for the whole run and derives an evidence tier for each observation row. [Overview](https://www.misp-project.org/taxonomies.html#_adversarial_execution_evidence)
 
 ### adversary
 
